@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Handling in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>ERROR HANDLING IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Error Handling JavaScript ka ek important feature hai jo program me aane wali errors ko handle
+                        karta hai. Iski help se application crash nahi hoti aur program smoothly execute hota rehta hai.
+                        JavaScript me <b>try</b>, <b>catch</b>, <b>finally</b> aur <b>throw</b> ka use karke errors ko
+                        detect aur handle kiya jata hai.
+                    </h4>
+                    <h4>
+                        <b>Error Handling is a JavaScript feature that detects and handles errors without stopping the
+                            execution of the program. It helps build reliable and user-friendly applications.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="error handling.png">
+                </div>
+
+                <div class="col-lg-12">
+                    
+                        <h3>What is Error Handling?</h3>
+                        <h4>
+                            Error Handling ek process hai jo program me aane wali errors ko detect aur handle karti hai
+                            taaki application properly work karti rahe.
+                        </h4>
+                        <h4>
+                            <b>Error Handling is the process of detecting and handling errors so that the program can
+                                continue running.</b>
+                        </h4>
+                    
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Why do We Use Error Handling?</h3>
+
+                    <h4>
+                        Error Handling ka use program ko crash hone se bachane aur errors ko properly manage karne ke
+                        liye kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>Error Handling is used to prevent program crashes and handle errors safely.</b>
+                    </h4>
+
+                    <ul>
+
+                        <li>Prevent Program Crash</li>
+
+                        <li>Handle Runtime Errors</li>
+
+                        <li>Show Useful Error Messages</li>
+
+                        <li>Improve Program Stability</li>
+
+                        <li>Make Applications Reliable</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>1. try Block</h3>
+
+                    <h4>
+                        <b>try</b> block me wo code likha jata hai jisme error aane ki possibility hoti hai.
+                    </h4>
+
+                    <h4>
+                        <b>The try block contains code that may produce an error.</b>
+                    </h4>
+
+                    <pre>
+try{
+
+// Code
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#tryExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="tryExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+try{
+
+console.log(name);
+
+}
+
+<b>Output:</b>
+
+ReferenceError
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>2. catch Block</h3>
+
+                    <h4>
+                        <b>catch</b> block error aane par execute hota hai aur error ko handle karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The catch block executes when an error occurs.</b>
+                    </h4>
+
+                    <pre>
+try{
+
+}
+
+catch(error){
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#catchExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="catchExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+try{
+
+console.log(name);
+
+}
+
+catch(error){
+
+console.log(error);
+
+}
+
+<b>Output:</b>
+
+ReferenceError
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>3. finally Block</h3>
+
+                    <h4>
+                        <b>finally</b> block hamesha execute hota hai, chahe error aaye ya na aaye.
+                    </h4>
+
+                    <h4>
+                        <b>The finally block always executes whether an error occurs or not.</b>
+                    </h4>
+
+                    <pre>
+try{
+
+}
+
+catch(error){
+
+}
+
+finally{
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#finallyExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="finallyExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+try{
+
+console.log("Try");
+
+}
+
+catch(error){
+
+console.log(error);
+
+}
+
+finally{
+
+console.log("Done");
+
+}
+
+<b>Output:</b>
+
+Try
+
+Done
+</pre>
+
+                    </div>
+
+                </div>
+               
+                <div class="col-lg-12">
+
+                    <h3>4. throw Statement</h3>
+
+                    <h4>
+                        <b>throw</b> statement custom error create karne ke liye use hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>The throw statement is used to create custom errors.</b>
+                    </h4>
+
+                    <pre>
+throw "Error Message";
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#throwExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="throwExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let age=15;
+
+if(age<18){
+
+throw "Not Eligible";
+
+}
+
+<b>Output:</b>
+
+Not Eligible
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>5. Common JavaScript Errors</h3>
+
+                    <h4>
+                        JavaScript me different types ke errors ho sakte hain.
+                    </h4>
+
+                    <h4>
+                        <b>JavaScript provides different types of errors.</b>
+                    </h4>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+
+                            <th>Error</th>
+
+                            <th>Description</th>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Syntax Error</td>
+
+                            <td>Invalid JavaScript syntax</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Reference Error</td>
+
+                            <td>Using an undefined variable</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Type Error</td>
+
+                            <td>Using a value incorrectly</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Range Error</td>
+
+                            <td>Value is out of allowed range</td>
+
+                        </tr>
+
+                    </table>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#errorExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="errorExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+console.log(user);
+
+<b>Output:</b>
+
+ReferenceError
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>6. Complete Example</h3>
+
+                    <h4>
+                        Ye example <b>try</b>, <b>catch</b> aur <b>finally</b> ka complete use dikhata hai.
+                    </h4>
+
+                    <h4>
+                        <b>This example demonstrates the complete use of try, catch, and finally.</b>
+                    </h4>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#completeExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="completeExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+try{
+
+let num=10;
+
+console.log(num);
+
+}
+
+catch(error){
+
+console.log(error);
+
+}
+
+finally{
+
+console.log("Program Finished");
+
+}
+
+<b>Output:</b>
+
+10
+
+Program Finished
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Summary Table</h3>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+
+                            <th>Keyword</th>
+
+                            <th>Purpose</th>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>try</td>
+
+                            <td>Contains risky code</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>catch</td>
+
+                            <td>Handles errors</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>finally</td>
+
+                            <td>Always executes</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>throw</td>
+
+                            <td>Creates custom errors</td>
+
+                        </tr>
+
+                    </table>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Key Points</h3>
+
+                    <ul>
+
+                        <li>Error Handling prevents programs from crashing.</li>
+
+                        <li><b>try</b> contains code that may produce an error.</li>
+
+                        <li><b>catch</b> handles runtime errors.</li>
+
+                        <li><b>finally</b> always executes.</li>
+
+                        <li><b>throw</b> creates custom errors.</li>
+
+                        <li>ReferenceError occurs when using an undefined variable.</li>
+
+                        <li>TypeError occurs when using a value incorrectly.</li>
+
+                        <li>Error Handling improves program stability and reliability.</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>Practice Questions</h3>
+
+                    <ol>
+
+                        <li>What is Error Handling?</li>
+
+                        <li>Why is Error Handling used?</li>
+
+                        <li>What is the purpose of the <b>try</b> block?</li>
+
+                        <li>What does the <b>catch</b> block do?</li>
+
+                        <li>What is the use of the <b>finally</b> block?</li>
+
+                        <li>What is the <b>throw</b> statement?</li>
+
+                        <li>Name any four JavaScript errors.</li>
+
+                        <li>What is a ReferenceError?</li>
+
+                        <li>What is a TypeError?</li>
+
+                        <li>Write a program using <b>try</b>, <b>catch</b>, and <b>finally</b>.</li>
+
+                    </ol>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+<a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

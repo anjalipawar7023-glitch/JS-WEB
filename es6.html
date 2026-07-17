@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6+ in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>ES6+ IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        ES6 (ECMAScript 2015) JavaScript ka modern version hai jo programming ko easy, clean aur
+                        efficient banata hai. Isme let, const, arrow functions, template literals, destructuring, spread
+                        operator, rest operator aur modules jaise naye features introduce kiye gaye hain. Aaj ke time me
+                        modern JavaScript development me ES6+ ka sabse zyada use hota hai.
+                    </h4>
+                    <h4>
+                        <b>ES6 (ECMAScript 2015) is the modern version of JavaScript. It introduces new features that
+                            make code simpler, cleaner, and easier to write.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="es6+.png">
+                </div>
+                <div class="col-lg-12">
+                    <h3>What is ES6?</h3>
+                    <h4>
+                        ES6 JavaScript ka updated version hai jo naye features aur better syntax provide karta hai.
+                    </h4>
+                    <h4>
+                        <b>ES6 is the updated version of JavaScript that provides new features and improved syntax.</b>
+                    </h4>
+                </div>
+                <div class="col-lg-12">
+                    <h3>What is ES6?</h3>
+                    <h4>
+                        ES6 JavaScript ka updated version hai jo naye features aur better syntax provide karta hai.
+                    </h4>
+                    <h4>
+                        <b>ES6 is the updated version of JavaScript that provides new features and improved syntax.</b>
+                    </h4>
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>1. let Keyword</h3>
+
+                    <h4>
+                        <b>let</b> Keyword variable declare karne ke liye use hota hai. Iski value baad me change ki ja
+                        sakti hai.
+                    </h4>
+
+                    <h4>
+                        <b>The let keyword is used to declare variables whose values can be changed later.</b>
+                    </h4>
+
+                    <pre>
+let variableName = value;
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#letExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="letExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let age = 20;
+
+age = 21;
+
+document.write(age);
+
+<b>Output:</b>
+
+21
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>2. const Keyword</h3>
+
+                    <h4>
+                        <b>const</b> Keyword fixed value declare karne ke liye use hota hai. Iski value change nahi ki
+                        ja sakti.
+                    </h4>
+
+                    <h4>
+                        <b>The const keyword is used to declare fixed variables whose values cannot be changed.</b>
+                    </h4>
+
+                    <pre>
+const variableName = value;
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#constExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="constExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+const country = "India";
+
+document.write(country);
+
+<b>Output:</b>
+
+India
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>3. Template Literals</h3>
+
+                    <h4>
+                        Template Literals backticks (` `) ka use karte hain aur variables ko string ke andar directly
+                        use karne ki facility dete hain.
+                    </h4>
+
+                    <h4>
+                        <b>Template literals use backticks and allow variables inside strings.</b>
+                    </h4>
+
+                    <pre>
+`Text ${variable}`
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#templateExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="templateExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let name = "Anjali";
+
+document.write(`Hello ${name}`);
+
+<b>Output:</b>
+
+Hello Anjali
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>4. Arrow Functions</h3>
+
+                    <h4>
+                        Arrow Function function likhne ka ek short aur modern syntax provide karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>Arrow functions provide a shorter and modern way to write functions.</b>
+                    </h4>
+
+                    <pre>
+const functionName = () => {
+
+};
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#arrowExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="arrowExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+const greet = () => {
+
+document.write("Hello");
+
+};
+
+greet();
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>5. Default Parameters</h3>
+
+                    <h4>
+                        Default Parameters function ke parameters ko default value provide karte hain. Agar argument
+                        pass nahi kiya jata, to default value use hoti hai.
+                    </h4>
+
+                    <h4>
+                        <b>Default parameters assign default values to function parameters if no value is passed.</b>
+                    </h4>
+
+                    <pre>
+function functionName(parameter = value){
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#defaultExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="defaultExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+function greet(name="Guest"){
+
+document.write(name);
+
+}
+
+greet();
+
+<b>Output:</b>
+
+Guest
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>6. Destructuring</h3>
+
+                    <h4>
+                        Destructuring ki help se object ya array ki values ko easily alag-alag variables me store kiya
+                        ja sakta hai.
+                    </h4>
+
+                    <h4>
+                        <b>Destructuring is used to extract values from arrays or objects into separate variables.</b>
+                    </h4>
+
+                    <pre>
+let {variable} = object;
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#destructuringExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="destructuringExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let person={
+
+name:"Anjali",
+
+age:21
+
+};
+
+let {name,age}=person;
+
+document.write(name);
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>7. Spread Operator (...)</h3>
+
+                    <h4>
+                        Spread Operator (...) array ya object ki values ko expand ya copy karne ke liye use hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>The spread operator (...) is used to copy or expand arrays and objects.</b>
+                    </h4>
+
+                    <pre>
+...array
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#spreadExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="spreadExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let arr1=[1,2];
+
+let arr2=[...arr1,3,4];
+
+document.write(arr2);
+
+<b>Output:</b>
+
+1,2,3,4
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>8. Rest Operator (...)</h3>
+
+                    <h4>
+                        Rest Operator (...) multiple values ko ek hi variable me collect karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The rest operator (...) collects multiple values into a single variable.</b>
+                    </h4>
+
+                    <pre>
+function name(...values){
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#restExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="restExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+function sum(...numbers){
+
+document.write(numbers.length);
+
+}
+
+sum(10,20,30);
+
+<b>Output:</b>
+
+3
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>9. Modules</h3>
+
+                    <h4>
+                        Modules code ko alag-alag files me organize karne ke liye use hote hain. Ye <b>import</b> aur
+                        <b>export</b> keywords ka use karte hain.
+                    </h4>
+
+                    <h4>
+                        <b>Modules help organize code into different files using import and export.</b>
+                    </h4>
+
+                    <pre>
+export
+
+import
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#moduleExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="moduleExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+// file1.js
+
+export const name="Anjali";
+
+// file2.js
+
+import {name} from "./file1.js";
+
+document.write(name);
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Summary Table</h3>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+                            <th>Feature</th>
+                            <th>Purpose</th>
+                        </tr>
+
+                        <tr>
+                            <td>let</td>
+                            <td>Declare variables whose values can change</td>
+                        </tr>
+
+                        <tr>
+                            <td>const</td>
+                            <td>Declare fixed variables</td>
+                        </tr>
+
+                        <tr>
+                            <td>Template Literals</td>
+                            <td>Create strings with variables</td>
+                        </tr>
+
+                        <tr>
+                            <td>Arrow Functions</td>
+                            <td>Short function syntax</td>
+                        </tr>
+
+                        <tr>
+                            <td>Default Parameters</td>
+                            <td>Assign default values to parameters</td>
+                        </tr>
+
+                        <tr>
+                            <td>Destructuring</td>
+                            <td>Extract values from objects or arrays</td>
+                        </tr>
+
+                        <tr>
+                            <td>Spread Operator (...)</td>
+                            <td>Copy or expand arrays and objects</td>
+                        </tr>
+
+                        <tr>
+                            <td>Rest Operator (...)</td>
+                            <td>Collect multiple values into one variable</td>
+                        </tr>
+
+                        <tr>
+                            <td>Modules</td>
+                            <td>Organize code into separate files</td>
+                        </tr>
+
+                    </table>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Key Points</h3>
+
+                    <ul>
+
+                        <li>ES6 stands for <b>ECMAScript 2015</b>.</li>
+
+                        <li><b>let</b> is used for variables whose values can change.</li>
+
+                        <li><b>const</b> is used for fixed values.</li>
+
+                        <li>Template Literals use <b>backticks (` `)</b> to create strings.</li>
+
+                        <li>Arrow Functions provide a shorter syntax for writing functions.</li>
+
+                        <li>Default Parameters assign default values to function parameters.</li>
+
+                        <li>Destructuring extracts values from arrays and objects.</li>
+
+                        <li>Spread Operator copies or expands arrays and objects.</li>
+
+                        <li>Rest Operator collects multiple values into a single variable.</li>
+
+                        <li>Modules organize JavaScript code into separate files.</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Practice Questions</h3>
+
+                    <ol>
+
+                        <li>What is ES6?</li>
+
+                        <li>Why is ES6 used in JavaScript?</li>
+
+                        <li>What is the difference between <b>let</b> and <b>const</b>?</li>
+
+                        <li>What are Template Literals?</li>
+
+                        <li>What are Arrow Functions?</li>
+
+                        <li>What are Default Parameters?</li>
+
+                        <li>What is Destructuring?</li>
+
+                        <li>What is the use of the Spread Operator?</li>
+
+                        <li>What is the difference between the Spread Operator and the Rest Operator?</li>
+
+                        <li>What are JavaScript Modules?</li>
+
+                    </ol>
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+<a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

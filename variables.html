@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables in JavaScript</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fb;
+        }
+
+        .col-lg-8 {
+            padding-top: 25px;
+        }
+
+        .section1 {
+            padding: 60px 0;
+        }
+
+        .container {
+            background: #fff;
+            border-radius: 18px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+        }
+
+        h1 {
+            color: #f7690a;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            color: #1f3b73;
+            margin-top: 40px;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            font-weight: 600;
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9;
+        }
+
+        ul li,
+        ol li {
+            line-height: 2;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center;
+        }
+
+        .table td {
+            text-align: center;
+        }
+
+        .home-btn {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 55px;
+            height: 55px;
+            background: #f7690a;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 24px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+            z-index: 9999;
+            transition: all .3s ease;
+        }
+
+        .home-btn:hover {
+            background: #e65c00;
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-5px) scale(1.08);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, .35);
+        }
+
+        .home-btn:focus {
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h1>VARIABLES IN JAVASCRIPT</h1>
+                </div>
+                <div class="col-lg-8">
+                    <h4>
+                        Variable ek container ki tarah hota hai jisme hum data store karte hain. Is data ko hum
+                        program me baad me use ya update kar sakte hain. JavaScript me variable banane ke liye
+                        <b>var</b>, <b>let</b> aur <b>const</b> keywords ka use kiya jata hai. Variables ki help se
+                        code ko organize, readable aur reusable banaya ja sakta hai.
+                    </h4>
+                    <h4>
+                        <b>A variable is a named container used to store data. It allows us to save values and use them
+                            later in a program. In JavaScript, variables are created using <u>var</u>, <u>let</u>, and
+                            <u>const</u>.</b>
+                    </h4>
+                </div>
+                <div class="col-lg-4">
+                    <img src="variable.png">
+                </div>
+                <div class="col-lg-12">
+                    <h3>What is a Variable?</h3>
+                    <h4>
+                        Variable ek naam wala container hota hai jisme hum kisi bhi type ka data store kar sakte hain,
+                        jaise number, text ya boolean value.
+                    </h4>
+                    <h4>
+                        <b> A variable is a named container used to store data such as numbers, text, or other
+                            values.</b>
+                    </h4>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Why Do We Use Variables?</h3>
+                    <h4>
+                        Variables ka use data ko store karne ke liye kiya jata hai taaki us data ko program me baar-baar
+                        use kiya ja sake.
+                    </h4>
+                    <h4>
+                        <b>Variables help us store data and reuse it whenever required.</b>
+                    </h4>
+                    <ul>
+                        <li><b>Store Name</b></li>
+                        <li><b>Store Age</b></li>
+                        <li><b>Store Marks</b></li>
+                        <li><b>Store Price</b></li>
+                        <li><b>Store Mobile Number</b></li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Types of Variables</h3>
+                    <h4>
+                        JavaScript me variables declare karne ke liye teen keywords use hote hain.
+                    </h4>
+                    <h4>
+                        <b>JavaScript provides three keywords to declare variables.</b>
+                    </h4>
+                    <ul>
+                        <li><b>var</b></li>
+                        <li><b>let</b></li>
+                        <li><b>const</b></li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+                    <h3>var Keyword</h3>
+                    <h4>
+                        <b><u>var</u></b> JavaScript me variable declare karne ka purana tarika hai. Iski value change
+                        bhi ho
+                        sakti hai aur ise dubara declare bhi kiya ja sakta hai.
+                    </h4>
+                    <h4>
+                        <b><u>var</u> is the old way to declare a variable. Its value can be changed and redeclared.</b>
+                    </h4>
+                    <pre>
+var name = "Anjali";
+document.write(name);
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>let Keyword</h3>
+
+                    <h4>
+                        <b><u>let</u></b> variable declare karne ka modern aur recommended tarika hai. Iski value badli
+                        ja
+                        sakti hai lekin ise dubara declare nahi kiya ja sakta.
+                    </h4>
+                    <h4>
+                        <b><u>let</u> is the modern way to declare a variable. Its value can be updated but cannot be
+                            redeclared.</b>
+                    </h4>
+                    <pre>
+let age = 20;
+age = 21;
+document.write(age);
+</pre>
+                </div>
+                <div class="col-lg-12">
+                    <h3>const Keyword</h3>
+                    <h4>
+                        <b><u>const</u> </b> use fixed value store karne ke liye hota hai. Ek baar value assign karne ke
+                        baad
+                        use change nahi kiya ja sakta.
+                    </h4>
+                    <h4>
+                        <b><u>const</u> is used for fixed values. Once assigned, its value cannot be changed.</b>
+                    </h4>
+                    <pre>
+const country = "India";
+document.write(country);
+</pre>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Variable Naming Rules</h3>
+                    <h4>
+                        Variable ka naam rakhte waqt kuch important rules follow karne hote hain.
+                    </h4>
+                    <h4>
+                        <b>Follow these rules while naming variables.</b>
+                    </h4>
+                    <ul>
+                        <li><b>Start with a letter, _ or $.</b></li>
+                        <li><b>Do not start with a number.</b></li>
+                        <li><b>No spaces are allowed.</b></li>
+                        <li><b>JavaScript is case-sensitive.</b></li>
+                        <li><b>Use meaningful names.</b></li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Example</h3>
+                    <h4>
+                        Neeche ek simple example diya gaya hai jisme do variables banaye gaye hain.
+                    </h4>
+                    <h4>
+                        The following example creates two variables.
+                    </h4>
+                    <pre>
+let name = "Anjali";
+let city = "Delhi";
+
+document.write(name);
+</pre>
+                    <div class="col-lg-12">
+                        <h3>Output</h3>
+                        <h4>
+                            Browser me output kuch is tarah dikhega.
+                        </h4>
+                        <h4>
+                            The browser displays the following output.
+                        </h4>
+                        <pre>
+Anjali
+</pre>
+                    </div>
+                    <div class="col-lg-12">
+                        <h3>Difference Between var, let and const</h3>
+                        <h4>
+                            Teeno keywords variables declare karte hain, lekin inke rules alag hote hain.
+                        </h4>
+                        <h4>
+                            <b>The table below shows the difference between <b><u>var</u></b>, <b><u>let</u></b>, and
+                                <b><u>const</u></b>.</b>
+                        </h4>
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>var</th>
+                                <th>let</th>
+                                <th>const</th>
+                            </tr>
+                            <tr>
+                                <td>Can be updated</td>
+                                <td>Can be updated</td>
+                                <td>Cannot be updated</td>
+                            </tr>
+                            <tr>
+                                <td>Can be redeclared</td>
+                                <td>Cannot be redeclared</td>
+                                <td>Cannot be redeclared</td>
+                            </tr>
+                            <tr>
+                                <td>Old Way</td>
+                                <td>Modern Way</td>
+                                <td>Fixed Value</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="col-lg-12">
+                        <h3>Key Points</h3>
+                        <h4>
+                            Revision ke liye in important points ko yaad rakhiye.
+                        </h4>
+                        <h4>
+                            <b> Remember these important points.</b>
+                        </h4>
+                        <ul>
+                            <li><b>Variables store data.</b></li>
+                            <li><b>JavaScript has var, let and const.</b></li>
+                            <li><b>let is mostly used in modern JavaScript.</b></li>
+                            <li><b>const is used for fixed values.</b></li>
+                            <li><b>Use meaningful variable names.</b></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-12">
+                        <h3>Practice Questions</h3>
+                        <h4>
+                            Neeche diye gaye questions ki practice kijiye.
+                        </h4>
+                        <h4>
+                            <b> Answer the following questions.</b>
+                        </h4>
+                        <ol>
+                            <li>What is a variable?</li>
+                            <li>Why do we use variables?</li>
+                            <li>Name the three variable keywords.</li>
+                            <li>Write the difference between let and const.</li>
+                            <li>Write the difference between var and let.</li>
+                            <li>Write the rules for naming variables.</li>
+                            <li>Write a JavaScript program to store your name.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="index.html#topics" class="home-btn">
+            <span class="glyphicon glyphicon-home"></span>
+        </a>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>

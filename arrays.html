@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+
+
+
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        li {
+            line-height: 2
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        .home-btn {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 55px;
+            height: 55px;
+            background: #f7690a;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 24px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+            z-index: 9999;
+            transition: all .3s ease;
+        }
+
+        .home-btn:hover {
+            background: #e65c00;
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-5px) scale(1.08);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, .35);
+        }
+
+        .home-btn:focus {
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>ARRAYS IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Array JavaScript ka ek special data structure hai jo ek hi variable me multiple values ko store
+                        karne ke liye use kiya jata hai. Agar hume bahut saari values ko alag-alag variables me store
+                        karne ke bajay ek hi variable me rakhna ho, to hum Array ka use karte hain. Array ki help se
+                        data ko access, update aur manage karna bahut easy ho jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>An array is a special data structure used to store multiple values in a single variable. It
+                            makes data management easier and more organized.</b>
+                    </h4>
+                </div>
+                <div class="col-lg-4">
+                    <img src="array.png">
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>What is an Array?</h3>
+                    <h4>
+                        Array ek collection hota hai jisme multiple values ko ek hi variable me store kiya jata
+                        hai. Array ke har value ka ek index number hota hai jo <b>0</b> se start hota hai.
+                    </h4>
+                    <h4>
+                        <b>An array is a collection of multiple values stored in a single variable. Each value
+                            is identified by an index starting from 0.</b>
+                    </h4>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Why do We Use Arrays?</h3>
+                    <h4>
+                        Array ka use multiple values ko ek hi variable me store karne ke liye kiya jata hai. Isse
+                        code simple, reusable aur easy to manage ho jata hai.
+                    </h4>
+                    <h4>
+                        <b>Arrays help store multiple values in a single variable, making the code cleaner and
+                            easier to manage.</b>
+                    </h4>
+                    <ul>
+                        <li>Store Multiple Values</li>
+                        <li>Reduce Code Repetition</li>
+                        <li>Easy Data Management</li>
+                        <li>Easy Access Using Index</li>
+                        <li>Improve Code Readability</li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Advantages of Arrays</h3>
+                    <h4>
+                        Array ka use karne se multiple values ko manage karna easy ho jata hai aur code ko baar-baar
+                        repeat nahi karna padta.
+                    </h4>
+                    <h4>
+                        <b>Arrays make the code organized, reusable, and easy to maintain.</b>
+                    </h4>
+                    <ul>
+                        <li>Store Multiple Values</li>
+                        <li>Easy to Access Data</li>
+                        <li>Reduce Code Length</li>
+                        <li>Easy to Update Values</li>
+                        <li>Improve Program Efficiency</li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Types of Arrays</h3>
+                    <h4>
+                        JavaScript me arrays ko unke data ke hisaab se alag-alag tarike se use kiya ja sakta hai.
+                    </h4>
+                    <h4>
+                        <b>JavaScript arrays can store different types of data.</b>
+                    </h4>
+                    <ul>
+                        <li>Numeric Array</li>
+                        <li>String Array</li>
+                        <li>Mixed Array</li>
+                        <li>Multidimensional Array</li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>1. Creating an Array</h3>
+
+                    <h4>
+                        Array ko square brackets <b>[ ]</b> ka use karke create kiya jata hai. Array ke andar values
+                        comma <b>(,)</b> se separate hoti hain.
+                    </h4>
+
+                    <h4>
+                        <b>An array is created using square brackets. Multiple values are separated by commas.</b>
+                    </h4>
+
+                    <pre>
+let arrayName = [value1, value2, value3];
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#createArray">
+                        View Examples
+                    </a>
+
+                    <div id="createArray" class="collapse">
+
+                        <pre>
+<b>Example 1: String Array</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Apple,Mango,Banana
+</pre>
+
+                        <pre>
+<b>Example 2: Number Array</b>
+
+let numbers = [10,20,30,40];
+
+document.write(numbers);
+
+<b>Output:</b>
+
+10,20,30,40
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>2. Accessing Array Elements</h3>
+
+                    <h4>
+                        Array ke elements ko unke <b>index number</b> ki help se access kiya jata hai. Array ka
+                        first index <b>0</b> hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>Array elements are accessed using their index number. The first index starts from 0.</b>
+                    </h4>
+
+                    <pre>
+arrayName[index];
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#accessArray">
+                        View Examples
+                    </a>
+
+                    <div id="accessArray" class="collapse">
+
+                        <pre>
+<b>Example 1: Access First Element</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits[0]);
+
+<b>Output:</b>
+
+Apple
+</pre>
+
+                        <pre>
+<b>Example 2: Access Third Element</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits[2]);
+
+<b>Output:</b>
+
+Banana
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>3. Updating Array Elements</h3>
+                    <h4>
+                        Array ke kisi bhi element ko uske index number ki help se update ya change kiya ja sakta
+                        hai.
+                    </h4>
+                    <h4>
+                        <b>Array elements can be updated using their index number.</b>
+                    </h4>
+                    <pre>
+arrayName[index] = newValue;
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#updateArray">
+                        View Examples
+                    </a>
+                    <div id="updateArray" class="collapse">
+                        <pre>
+<b>Example 1: Update Fruit Name</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+fruits[1] = "Orange";
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Apple,Orange,Banana
+</pre>
+                        <pre>
+<b>Example 2: Update Number</b>
+
+let numbers = [10,20,30];
+
+numbers[0] = 100;
+
+document.write(numbers);
+
+<b>Output:</b>
+
+100,20,30
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>4. Array Length Property</h3>
+
+                    <h4>
+                        <b>length</b> property ka use array me total elements ki sankhya jaanne ke liye kiya jata
+                        hai.
+                    </h4>
+
+                    <h4>
+                        <b>The length property returns the total number of elements in an array.</b>
+                    </h4>
+
+                    <pre>
+arrayName.length
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#arrayLength">
+                        View Examples
+                    </a>
+
+                    <div id="arrayLength" class="collapse">
+
+                        <pre>
+<b>Example 1: Find Length</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits.length);
+
+<b>Output:</b>
+
+3
+</pre>
+
+                        <pre>
+<b>Example 2: Number Array Length</b>
+
+let numbers = [10,20,30,40,50];
+
+document.write(numbers.length);
+
+<b>Output:</b>
+
+5
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+                    <h3>Common Array Methods</h3>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Method</th>
+                            <th>Use</th>
+                        </tr>
+                        <tr>
+                            <td>push()</td>
+                            <td>Add item at the end</td>
+                        </tr>
+                        <tr>
+                            <td>pop()</td>
+                            <td>Remove last item</td>
+                        </tr>
+                        <tr>
+                            <td>shift()</td>
+                            <td>Remove first item</td>
+                        </tr>
+                        <tr>
+                            <td>unshift()</td>
+                            <td>Add item at the beginning</td>
+                        </tr>
+                        <tr>
+                            <td>slice()</td>
+                            <td>Returns a part of an array</td>
+                        </tr>
+                        <tr>
+                            <td>splice()</td>
+                            <td>Add or remove elements</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>5. push() Method</h3>
+
+                    <h4>
+                        <b>push()</b> Method ka use array ke end me ek ya ek se zyada naye elements add karne ke
+                        liye kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>The push() method adds one or more elements to the end of an array.</b>
+                    </h4>
+
+                    <pre>
+array.push(value);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#pushExample">
+                        View Examples
+                    </a>
+
+                    <div id="pushExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Add One Element</b>
+
+let fruits = ["Apple","Mango"];
+
+fruits.push("Banana");
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Apple,Mango,Banana
+</pre>
+
+                        <pre>
+<b>Example 2: Add Multiple Elements</b>
+
+let colors = ["Red","Blue"];
+
+colors.push("Green","Yellow");
+
+document.write(colors);
+
+<b>Output:</b>
+
+Red,Blue,Green,Yellow
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>6. pop() Method</h3>
+
+                    <h4>
+                        <b>pop()</b> Method ka use array ke last element ko remove karne ke liye kiya jata hai. Ye
+                        remove kiye gaye element ko return bhi karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The pop() method removes the last element from an array and returns it.</b>
+                    </h4>
+
+                    <pre>
+array.pop();
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#popExample">
+                        View Examples
+                    </a>
+
+                    <div id="popExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Remove Last Element</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+fruits.pop();
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Apple,Mango
+</pre>
+
+                        <pre>
+<b>Example 2: Store Removed Element</b>
+
+let colors = ["Red","Blue","Green"];
+
+let removed = colors.pop();
+
+document.write(removed);
+
+<b>Output:</b>
+
+Green
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>7. shift() Method</h3>
+
+                    <h4>
+                        <b>shift()</b> Method ka use array ke first element ko remove karne ke liye kiya jata hai.
+                        Ye remove kiye gaye element ko return bhi karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The shift() method removes the first element from an array and returns it.</b>
+                    </h4>
+
+                    <pre>
+array.shift();
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#shiftExample">
+                        View Examples
+                    </a>
+
+                    <div id="shiftExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Remove First Element</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+fruits.shift();
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Mango,Banana
+</pre>
+
+                        <pre>
+<b>Example 2: Store Removed Element</b>
+
+let colors = ["Red","Blue","Green"];
+
+let removed = colors.shift();
+
+document.write(removed);
+
+<b>Output:</b>
+
+Red
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>8. unshift() Method</h3>
+
+                    <h4>
+                        <b>unshift()</b> Method ka use array ke beginning (start) me ek ya ek se zyada naye elements
+                        add karne ke liye kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>The unshift() method adds one or more elements to the beginning of an array.</b>
+                    </h4>
+
+                    <pre>
+array.unshift(value);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#unshiftExample">
+                        View Examples
+                    </a>
+
+                    <div id="unshiftExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Add One Element</b>
+
+let fruits = ["Mango","Banana"];
+
+fruits.unshift("Apple");
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Apple,Mango,Banana
+</pre>
+
+                        <pre>
+<b>Example 2: Add Multiple Elements</b>
+
+let colors = ["Green","Blue"];
+
+colors.unshift("Red","Yellow");
+
+document.write(colors);
+
+<b>Output:</b>
+
+Red,Yellow,Green,Blue
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>9. splice() Method</h3>
+
+                    <h4>
+                        <b>splice()</b> Method ka use array me elements ko add, remove ya replace karne ke liye kiya
+                        jata hai. Ye original array ko change kar deta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The splice() method is used to add, remove, or replace elements in an array.</b>
+                    </h4>
+
+                    <pre>
+array.splice(start, deleteCount, item1, item2);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#spliceExample">
+                        View Examples
+                    </a>
+
+                    <div id="spliceExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Remove an Element</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+fruits.splice(1,1);
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Apple,Banana
+</pre>
+
+                        <pre>
+<b>Example 2: Replace an Element</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+fruits.splice(1,1,"Orange");
+
+document.write(fruits);
+
+<b>Output:</b>
+
+Apple,Orange,Banana
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>10. slice() Method</h3>
+
+                    <h4>
+                        <b>slice()</b> Method ka use array ke kisi selected part ki copy banane ke liye kiya jata
+                        hai. Ye original array ko change nahi karta.
+                    </h4>
+
+                    <h4>
+                        <b>The slice() method returns a selected portion of an array without changing the original
+                            array.</b>
+                    </h4>
+
+                    <pre>
+array.slice(start, end);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#sliceExample">
+                        View Examples
+                    </a>
+
+                    <div id="sliceExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Get Selected Elements</b>
+
+let fruits = ["Apple","Mango","Banana","Orange"];
+
+let result = fruits.slice(1,3);
+
+document.write(result);
+
+<b>Output:</b>
+
+Mango,Banana
+</pre>
+
+                        <pre>
+<b>Example 2: Copy an Array</b>
+
+let numbers = [10,20,30,40];
+
+let copy = numbers.slice();
+
+document.write(copy);
+
+<b>Output:</b>
+
+10,20,30,40
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>11. concat() Method</h3>
+
+                    <h4>
+                        <b>concat()</b> Method ka use do ya do se zyada arrays ko jodne ke liye kiya jata hai. Ye
+                        original arrays ko change nahi karta.
+                    </h4>
+
+                    <h4>
+                        <b>The concat() method joins two or more arrays and returns a new array.</b>
+                    </h4>
+
+                    <pre>
+array1.concat(array2);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#concatExample">
+                        View Examples
+                    </a>
+
+                    <div id="concatExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Join Two Arrays</b>
+
+let fruits = ["Apple","Mango"];
+
+let colors = ["Red","Blue"];
+
+let result = fruits.concat(colors);
+
+document.write(result);
+
+<b>Output:</b>
+
+Apple,Mango,Red,Blue
+</pre>
+
+                        <pre>
+<b>Example 2: Join Three Arrays</b>
+
+let a = [1,2];
+
+let b = [3,4];
+
+let c = [5,6];
+
+let result = a.concat(b,c);
+
+document.write(result);
+
+<b>Output:</b>
+
+1,2,3,4,5,6
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>12. indexOf() Method</h3>
+
+                    <h4>
+                        <b>indexOf()</b> Method ka use array me kisi element ka index number find karne ke liye kiya
+                        jata hai. Agar element present nahi hota to <b>-1</b> return karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The indexOf() method returns the index of an element. If the element is not found, it
+                            returns -1.</b>
+                    </h4>
+
+                    <pre>
+array.indexOf(value);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#indexExample">
+                        View Examples
+                    </a>
+
+                    <div id="indexExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Find Element Index</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits.indexOf("Mango"));
+
+<b>Output:</b>
+
+1
+</pre>
+
+                        <pre>
+<b>Example 2: Element Not Found</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits.indexOf("Orange"));
+
+<b>Output:</b>
+
+-1
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>13. includes() Method</h3>
+
+                    <h4>
+                        <b>includes()</b> Method check karta hai ki diya gaya element array me present hai ya nahi.
+                        Agar present ho to <b>true</b> aur nahi ho to <b>false</b> return karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The includes() method checks whether an element exists in an array.</b>
+                    </h4>
+
+                    <pre>
+array.includes(value);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#includesExample">
+                        View Examples
+                    </a>
+
+                    <div id="includesExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Element Exists</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits.includes("Banana"));
+
+<b>Output:</b>
+
+true
+</pre>
+
+                        <pre>
+<b>Example 2: Element Does Not Exist</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits.includes("Orange"));
+
+<b>Output:</b>
+
+false
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>14. join() Method</h3>
+
+                    <h4>
+                        <b>join()</b> Method array ke sabhi elements ko ek string me convert karta hai. Hum apni
+                        choice ka separator bhi use kar sakte hain.
+                    </h4>
+
+                    <h4>
+                        <b>The join() method converts all array elements into a single string.</b>
+                    </h4>
+
+                    <pre>
+array.join(separator);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#joinExample">
+                        View Examples
+                    </a>
+
+                    <div id="joinExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Join Using Hyphen</b>
+
+let fruits = ["Apple","Mango","Banana"];
+
+document.write(fruits.join(" - "));
+
+<b>Output:</b>
+
+Apple - Mango - Banana
+</pre>
+
+                        <pre>
+<b>Example 2: Join Using Space</b>
+
+let colors = ["Red","Green","Blue"];
+
+document.write(colors.join(" "));
+
+<b>Output:</b>
+
+Red Green Blue
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Summary Table</h3>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+                            <th>Method</th>
+                            <th>Purpose</th>
+                        </tr>
+
+                        <tr>
+                            <td>push()</td>
+                            <td>Add element at the end</td>
+                        </tr>
+
+                        <tr>
+                            <td>pop()</td>
+                            <td>Remove last element</td>
+                        </tr>
+
+                        <tr>
+                            <td>shift()</td>
+                            <td>Remove first element</td>
+                        </tr>
+
+                        <tr>
+                            <td>unshift()</td>
+                            <td>Add element at the beginning</td>
+                        </tr>
+
+                        <tr>
+                            <td>splice()</td>
+                            <td>Add, remove or replace elements</td>
+                        </tr>
+
+                        <tr>
+                            <td>slice()</td>
+                            <td>Return selected elements</td>
+                        </tr>
+
+                        <tr>
+                            <td>concat()</td>
+                            <td>Join two or more arrays</td>
+                        </tr>
+
+                        <tr>
+                            <td>indexOf()</td>
+                            <td>Find element index</td>
+                        </tr>
+
+                        <tr>
+                            <td>includes()</td>
+                            <td>Check element exists or not</td>
+                        </tr>
+
+                        <tr>
+                            <td>join()</td>
+                            <td>Convert array into string</td>
+                        </tr>
+
+                    </table>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>Key Points</h3>
+
+                    <ul>
+
+                        <li>An array stores multiple values in a single variable.</li>
+
+                        <li>Array indexing starts from <b>0</b>.</li>
+
+                        <li><b>push()</b> adds elements at the end.</li>
+
+                        <li><b>pop()</b> removes the last element.</li>
+
+                        <li><b>shift()</b> removes the first element.</li>
+
+                        <li><b>unshift()</b> adds elements at the beginning.</li>
+
+                        <li><b>splice()</b> can add, remove, or replace elements.</li>
+
+                        <li><b>slice()</b> returns a part of an array.</li>
+
+                        <li><b>concat()</b> joins multiple arrays.</li>
+
+                        <li><b>includes()</b> returns true or false.</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>Practice Questions</h3>
+
+                    <ol>
+
+                        <li>What is an Array?</li>
+
+                        <li>Why do we use Arrays?</li>
+
+                        <li>How do you create an array in JavaScript?</li>
+
+                        <li>What is array indexing?</li>
+
+                        <li>What is the difference between <b>push()</b> and <b>pop()</b>?</li>
+
+                        <li>What is the difference between <b>shift()</b> and <b>unshift()</b>?</li>
+
+                        <li>What is the use of <b>splice()</b> method?</li>
+
+                        <li>What is the difference between <b>splice()</b> and <b>slice()</b>?</li>
+
+                        <li>What is the purpose of the <b>concat()</b> method?</li>
+
+                        <li>What is the use of <b>indexOf()</b> and <b>includes()</b>?</li>
+
+                    </ol>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <a href="index.html#topics" class="home-btn">
+        <span class="glyphicon glyphicon-home"></span>
+    </a>
+
+    <!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- Latest compiled JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

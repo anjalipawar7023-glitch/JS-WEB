@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        li {
+            line-height: 2
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>FUNCTIONS IN JAVASCRIPT</h1>
+                </div>
+                <div class="col-lg-8">
+                    <h4>
+                        Function JavaScript ka ek reusable block of code hota hai jo kisi specific task ko perform karta
+                        hai. Ek baar function banane ke baad use program me jitni baar chahe call kiya ja sakta hai.
+                        Isse code repeat nahi hota, program easy ho jata hai aur code ko maintain karna bhi simple ho
+                        jata hai. JavaScript me alag-alag types ke functions hote hain jaise Function Declaration,
+                        Function Expression, Arrow Function aur Callback Function.
+                    </h4>
+                    <h4>
+                        <b>A function is a reusable block of code that performs a specific task. It can be called
+                            multiple times, making the code more organized, reusable, and easier to maintain.</b>
+                    </h4>
+                </div>
+
+
+                <div class="col-lg-4">
+                   <img src="functions.png">
+                </div>
+                <div class="col-lg-12">
+                    <h3>What is a Function?</h3>
+                    <h4>
+                        Function ek reusable block of code hota hai jo kisi specific task ko perform karta hai. Function
+                        tabhi execute hota hai jab use call kiya jata hai.
+                    </h4>
+                    <h4>
+                        <b>A function is a reusable block of code that performs a specific task. It runs only when it is
+                            called.</b>
+                    </h4>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Why do We Use Functions?</h3>
+                    <h4>
+                        Functions ka use code ko reusable banane ke liye kiya jata hai. Agar ek hi code ko baar-baar use
+                        karna ho to us code ko function ke andar likh dete hain aur jab zarurat ho tab function ko call
+                        kar lete hain.
+                    </h4>
+                    <h4>
+                        <b>Functions make the code reusable, organized, and easier to maintain.</b>
+                    </h4>
+                    <ul>
+                        <li>Reduce Code Repetition</li>
+                        <li>Improve Code Readability</li>
+                        <li>Make Code Reusable</li>
+                        <li>Easy to Debug</li>
+                        <li>Easy to Maintain</li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Advantages of Functions</h3>
+
+                    <h4>
+                        Functions ka use karne se code ko likhna aur samajhna easy ho jata hai. Ye code ko reusable
+                        banate hain aur baar-baar same code likhne ki zarurat nahi padti.
+                    </h4>
+
+                    <h4>
+                        <b>Functions make the code reusable, organized, and easier to maintain.</b>
+                    </h4>
+
+                    <ul>
+                        <li>Reduce Code Repetition</li>
+                        <li>Improve Code Readability</li>
+                        <li>Make Code Reusable</li>
+                        <li>Easy to Debug</li>
+                        <li>Easy to Maintain</li>
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Types of Functions</h3>
+
+                    <h4>
+                        JavaScript me alag-alag situations ke liye different types ke functions use kiye jate hain.
+                    </h4>
+
+                    <h4>
+                        <b>JavaScript provides different types of functions for different programming needs.</b>
+                    </h4>
+
+                    <ul>
+                        <li>Function Declaration</li>
+                        <li>Function Expression</li>
+                        <li>Anonymous Function</li>
+                        <li>Arrow Function</li>
+                        <li>Callback Function</li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>1. Function Declaration</h3>
+
+                    <h4>
+                        Function Declaration JavaScript me function banane ka sabse common tarika hai. Function ko
+                        <b>function</b> keyword ki help se define kiya jata hai aur baad me usse call kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>A function declaration is the most common way to create a function using the function
+                            keyword.</b>
+                    </h4>
+
+                    <pre>
+function functionName(){
+
+    // Code
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#functionDeclaration">
+                        View Examples
+                    </a>
+
+                    <div id="functionDeclaration" class="collapse">
+
+                        <pre>
+<b>Example 1: Print Hello</b>
+
+function greet(){
+
+    document.write("Hello");
+
+}
+
+greet();
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+                        <pre>
+<b>Example 2: Welcome Message</b>
+
+function welcome(){
+
+    document.write("Welcome to JavaScript");
+
+}
+
+welcome();
+
+<b>Output:</b>
+
+Welcome to JavaScript
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>2. Function Expression</h3>
+
+                    <h4>
+                        Function Expression me function ko ek variable ke andar store kiya jata hai. Function ko
+                        variable ke naam se call kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>A function expression stores a function inside a variable.</b>
+                    </h4>
+
+                    <pre>
+let variableName = function(){
+
+    // Code
+
+};
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#functionExpression">
+                        View Examples
+                    </a>
+
+                    <div id="functionExpression" class="collapse">
+
+                        <pre>
+<b>Example 1: Greeting</b>
+
+let greet = function(){
+
+    document.write("Hello");
+
+};
+
+greet();
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+                        <pre>
+<b>Example 2: Addition</b>
+
+let add = function(){
+
+    document.write(10 + 20);
+
+};
+
+add();
+
+<b>Output:</b>
+
+30
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>3. Anonymous Function</h3>
+
+                    <h4>
+                        Anonymous Function ek aisa function hota hai jiska koi naam nahi hota. Ye aksar Function
+                        Expression aur Callback Function ke saath use kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>An anonymous function is a function without a name.</b>
+                    </h4>
+
+                    <pre>
+let variable = function(){
+
+    // Code
+
+};
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#anonymousFunction">
+                        View Examples
+                    </a>
+
+                    <div id="anonymousFunction" class="collapse">
+
+                        <pre>
+<b>Example 1: Anonymous Function</b>
+
+let greet = function(){
+
+    document.write("Hello");
+
+};
+
+greet();
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+                        <pre>
+<b>Example 2: Print Number</b>
+
+let number = function(){
+
+    document.write(100);
+
+};
+
+number();
+
+<b>Output:</b>
+
+100
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>4. Arrow Function</h3>
+
+                    <h4>
+                        Arrow Function JavaScript me function likhne ka ek short aur modern tarika hai. Isme <b>=></b>
+                        (arrow operator) ka use hota hai aur code chhota ho jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>An arrow function is a shorter and modern way to write a function.</b>
+                    </h4>
+
+                    <pre>
+const functionName = () =>{
+
+    // Code
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#arrowFunction">
+                        View Examples
+                    </a>
+
+                    <div id="arrowFunction" class="collapse">
+
+                        <pre>
+<b>Example 1: Print Hello</b>
+
+const greet = () =>{
+
+    document.write("Hello");
+
+}
+
+greet();
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+                        <pre>
+<b>Example 2: Addition</b>
+
+const add = () =>{
+
+    document.write(10 + 20);
+
+}
+
+add();
+
+<b>Output:</b>
+
+30
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>5. Parameters and Arguments</h3>
+
+                    <h4>
+                        Parameters function ke andar likhe jane wale variables hote hain, jabki Arguments function call
+                        karte time pass ki jane wali actual values hoti hain.
+                    </h4>
+
+                    <h4>
+                        <b>Parameters are variables in a function, while arguments are the actual values passed to the
+                            function.</b>
+                    </h4>
+
+                    <pre>
+function functionName(parameter){
+
+}
+
+functionName(argument);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#parameterArgument">
+                        View Examples
+                    </a>
+
+                    <div id="parameterArgument" class="collapse">
+
+                        <pre>
+<b>Example 1: Addition</b>
+
+function add(a,b){
+
+document.write(a+b);
+
+}
+
+add(10,20);
+
+<b>Output:</b>
+
+30
+</pre>
+
+                        <pre>
+<b>Example 2: Greeting User</b>
+
+function greet(name){
+
+document.write("Hello " + name);
+
+}
+
+greet("Anjali");
+
+<b>Output:</b>
+
+Hello Anjali
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>6. Return Statement</h3>
+
+                    <h4>
+                        <b>return</b> Statement function se kisi value ko wapas bhejne ke liye use kiya jata hai. Return
+                        hone ke baad function execute hona band ho jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>The return statement sends a value back from a function.</b>
+                    </h4>
+
+                    <pre>
+return value;
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#returnStatement">
+                        View Examples
+                    </a>
+
+                    <div id="returnStatement" class="collapse">
+
+                        <pre>
+<b>Example 1: Square of Number</b>
+
+function square(num){
+
+return num*num;
+
+}
+
+document.write(square(5));
+
+<b>Output:</b>
+
+25
+</pre>
+
+                        <pre>
+<b>Example 2: Addition</b>
+
+function add(a,b){
+
+return a+b;
+
+}
+
+document.write(add(10,20));
+
+<b>Output:</b>
+
+30
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>7. Callback Function</h3>
+
+                    <h4>
+                        Callback Function ek aisa function hota hai jo kisi doosre function ko argument ke roop me pass
+                        kiya jata hai aur baad me execute hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>A callback function is a function that is passed as an argument to another function.</b>
+                    </h4>
+
+                    <pre>
+function first(callback){
+
+callback();
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#callbackFunction">
+                        View Examples
+                    </a>
+
+                    <div id="callbackFunction" class="collapse">
+
+                        <pre>
+<b>Example 1: Greeting</b>
+
+function greet(){
+
+document.write("Hello");
+
+}
+
+function execute(callback){
+
+callback();
+
+}
+
+execute(greet);
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+                        <pre>
+<b>Example 2: Welcome User</b>
+
+function welcome(){
+
+document.write("Welcome");
+
+}
+
+function start(callback){
+
+callback();
+
+}
+
+start(welcome);
+
+<b>Output:</b>
+
+Welcome
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>8. Function Scope</h3>
+
+                    <h4>
+                        Scope batata hai ki variable ko program ke kis part se access kiya ja sakta hai. JavaScript me
+                        mainly <b>Global Scope</b> aur <b>Local Scope</b> hote hain.
+                    </h4>
+
+                    <h4>
+                        <b>Scope defines where a variable can be accessed in a program.</b>
+                    </h4>
+
+                    <pre>
+Global Scope
+
+Local Scope
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#scopeExample">
+                        View Examples
+                    </a>
+
+                    <div id="scopeExample" class="collapse">
+
+                        <pre>
+<b>Example 1: Global Scope</b>
+
+let name = "Anjali";
+
+function show(){
+
+document.write(name);
+
+}
+
+show();
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                        <pre>
+<b>Example 2: Local Scope</b>
+
+function show(){
+
+let age = 21;
+
+document.write(age);
+
+}
+
+show();
+
+<b>Output:</b>
+
+21
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>Summary Table</h3>
+                    <h4>
+                        Neeche di gayi table me Functions ke important concepts aur unke uses diye gaye hain.
+                    </h4>
+                    <h4>
+                        <b>The following table summarizes the important function concepts and their uses.</b>
+                    </h4>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Concept</th>
+                            <th>Purpose</th>
+                        </tr>
+                        <tr>
+                            <td>Function Declaration</td>
+                            <td>Create a function using the function keyword.</td>
+                        </tr>
+                        <tr>
+                            <td>Function Expression</td>
+                            <td>Store a function inside a variable.</td>
+                        </tr>
+                        <tr>
+                            <td>Anonymous Function</td>
+                            <td>Create a function without a name.</td>
+                        </tr>
+                        <tr>
+                            <td>Arrow Function</td>
+                            <td>Write functions using shorter syntax.</td>
+                        </tr>
+                        <tr>
+                            <td>Parameters</td>
+                            <td>Receive values in a function.</td>
+                        </tr>
+                        <tr>
+                            <td>Arguments</td>
+                            <td>Pass values while calling a function.</td>
+                        </tr>
+                        <tr>
+                            <td>Return Statement</td>
+                            <td>Return a value from a function.</td>
+                        </tr>
+                        <tr>
+                            <td>Callback Function</td>
+                            <td>Pass a function as an argument.</td>
+                        </tr>
+                        <tr>
+                            <td>Scope</td>
+                            <td>Define where variables can be accessed.</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Key Points</h3>
+                    <h4>
+                        Revision ke liye in important points ko yaad rakhiye.
+                    </h4>
+                    <h4>
+                        <b>Remember these important points.</b>
+                    </h4>
+                    <ul>
+                        <li>Functions are reusable blocks of code.</li>
+                        <li>A function executes only when it is called.</li>
+                        <li>Function Declaration is the most common way to create a function.</li>
+                        <li>Function Expression stores a function in a variable.</li>
+                        <li>Anonymous Functions do not have a function name.</li>
+                        <li>Arrow Functions provide shorter syntax.</li>
+                        <li>Parameters receive values, while Arguments pass values.</li>
+                        <li>The <b>return</b> statement sends a value back from a function.</li>
+                        <li>Callback Functions are passed as arguments to other functions.</li>
+                        <li>Scope controls where variables can be accessed.</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Practice Questions</h3>
+                    <ol>
+                        <li>What is a function?</li>
+                        <li>What is the difference between parameters and arguments?</li>
+                        <li>What is a return statement?</li>
+                        <li>What is an arrow function?</li>
+                        <li>What is a callback function?</li>
+                    </ol>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

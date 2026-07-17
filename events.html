@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>EVENTS IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Events webpage par hone wali actions hote hain, jaise button par click karna, keyboard se type
+                        karna, mouse ko move karna ya form submit karna. JavaScript in actions ko detect karke unke
+                        according code execute karta hai. Isi wajah se website interactive aur user-friendly ban jati
+                        hai.
+                    </h4>
+                    <h4>
+                        <b>Events are actions that occur on a webpage, such as clicking, typing, or moving the mouse.
+                            JavaScript responds to these actions by executing specific code.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="events.png">
+                </div>
+
+                <div class="col-lg-12">
+
+
+                    <h3>What is an Event?</h3>
+
+                    <h4>
+                        Event user ya browser dwara perform ki gayi koi action hoti hai, jaise click, key press ya
+                        mouse movement.
+                    </h4>
+
+                    <h4>
+                        <b>An event is an action performed by the user or browser, such as a click, key press, or
+                            mouse movement.</b>
+                    </h4>
+
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Why do We Use Events?</h3>
+
+                    <h4>
+                        Events ka use webpage ko interactive banane ke liye kiya jata hai. User koi action karta hai to
+                        JavaScript uske according response deti hai.
+                    </h4>
+
+                    <h4>
+                        <b>Events are used to make web pages interactive by responding to user actions.</b>
+                    </h4>
+
+                    <ul>
+
+                        <li>Button Click</li>
+
+                        <li>Mouse Hover</li>
+
+                        <li>Keyboard Input</li>
+
+                        <li>Form Submission</li>
+
+                        <li>Input Change</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Common Events</h3>
+                    <h4>
+                        JavaScript me bahut se events available hain jo different user actions ko handle karte hain.
+                    </h4>
+
+                    <h4>
+                        <b>JavaScript provides different events to handle user interactions.</b>
+                    </h4>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Event</th>
+                            <th>Purpose</th>
+                        </tr>
+                        <tr>
+                            <td>onclick</td>
+                            <td>Runs when an element is clicked</td>
+                        </tr>
+                        <tr>
+                            <td>ondblclick</td>
+                            <td>Runs on double click</td>
+                        </tr>
+                        <tr>
+                            <td>onmouseover</td>
+                            <td>Runs when mouse enters</td>
+                        </tr>
+                        <tr>
+                            <td>onmouseout</td>
+                            <td>Runs when mouse leaves</td>
+                        </tr>
+                        <tr>
+                            <td>onkeydown</td>
+                            <td>Runs when a key is pressed</td>
+                        </tr>
+                        <tr>
+                            <td>onkeyup</td>
+                            <td>Runs when a key is released</td>
+                        </tr>
+                        <tr>
+                            <td>onchange</td>
+                            <td>Runs when value changes</td>
+                        </tr>
+                        <tr>
+                            <td>onsubmit</td>
+                            <td>Runs when a form is submitted</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>1. onclick Event</h3>
+
+                    <h4>
+                        <b>onclick</b> Event tab execute hota hai jab user kisi element par click karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The onclick event occurs when the user clicks on an element.</b>
+                    </h4>
+
+                    <pre>
+onclick="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#onclickExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="onclickExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;button onclick="show()"&gt;
+
+Click Me
+
+&lt;/button&gt;
+
+&lt;script&gt;
+
+function show(){
+
+alert("Hello");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Alert Box : Hello
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>2. ondblclick Event</h3>
+                    <h4>
+                        <b>ondblclick</b> Event tab execute hota hai jab user kisi element par double click karta hai.
+                    </h4>
+                    <h4>
+                        <b>The ondblclick event occurs when the user double-clicks an element.</b>
+                    </h4>
+                    <pre>
+ondblclick="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#dblclickExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="dblclickExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;button ondblclick="show()"&gt;
+
+Double Click
+
+&lt;/button&gt;
+
+&lt;script&gt;
+
+function show(){
+
+alert("Double Click");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Alert Box : Double Click
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>3. onmouseover Event</h3>
+                    <h4>
+                        <b>onmouseover</b> Event tab execute hota hai jab mouse kisi element ke upar aata hai.
+                    </h4>
+                    <h4>
+                        <b>The onmouseover event occurs when the mouse pointer moves over an element.</b>
+                    </h4>
+                    <pre>
+onmouseover="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#mouseoverExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="mouseoverExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;p onmouseover="change()"&gt;
+
+Move Mouse Here
+
+&lt;/p&gt;
+
+&lt;script&gt;
+
+function change(){
+
+alert("Mouse Over");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Alert Box : Mouse Over
+</pre>
+
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>4. onmouseout Event</h3>
+                    <h4>
+                        <b>onmouseout</b> Event tab execute hota hai jab mouse kisi element se bahar jata hai.
+                    </h4>
+                    <h4>
+                        <b>The onmouseout event occurs when the mouse pointer leaves an element.</b>
+                    </h4>
+                    <pre>
+onmouseout="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#mouseoutExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="mouseoutExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;p onmouseout="bye()"&gt;
+
+Move Mouse Away
+
+&lt;/p&gt;
+
+&lt;script&gt;
+
+function bye(){
+
+alert("Mouse Out");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Alert Box : Mouse Out
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>5. onkeydown Event</h3>
+                    <h4>
+                        <b>onkeydown</b> Event tab execute hota hai jab keyboard ki koi key press ki jati hai.
+                    </h4>
+                    <h4>
+                        <b>The onkeydown event occurs when a keyboard key is pressed.</b>
+                    </h4>
+                    <pre>
+onkeydown="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#keydownExample"><span
+                            class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="keydownExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;input onkeydown="press()"&gt;
+
+&lt;script&gt;
+
+function press(){
+
+console.log("Key Pressed");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Key Pressed
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>6. onkeyup Event</h3>
+                    <h4>
+                        <b>onkeyup</b> Event tab execute hota hai jab keyboard ki press ki hui key ko release kiya jata
+                        hai.
+                    </h4>
+                    <h4>
+                        <b>The onkeyup event occurs when a keyboard key is released.</b>
+                    </h4>
+                    <pre>
+onkeyup="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#keyupExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="keyupExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;input onkeyup="show()"&gt;
+
+&lt;script&gt;
+
+function show(){
+
+console.log("Key Released");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Key Released
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>7. onchange Event</h3>
+                    <h4>
+                        <b>onchange</b> Event tab execute hota hai jab input ya select element ki value change hoti hai.
+                    </h4>
+                    <h4>
+                        <b>The onchange event occurs when the value of an element changes.</b>
+                    </h4>
+                    <pre>
+onchange="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#changeExample">
+                        View Examples
+                    </a>
+                    <div id="changeExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;select onchange="show()"&gt;
+
+&lt;option&gt;HTML&lt;/option&gt;
+
+&lt;option&gt;JavaScript&lt;/option&gt;
+
+&lt;/select&gt;
+
+&lt;script&gt;
+
+function show(){
+
+alert("Value Changed");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Alert Box : Value Changed
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>8. onsubmit Event</h3>
+                    <h4>
+                        <b>onsubmit</b> Event tab execute hota hai jab form submit kiya jata hai.
+                    </h4>
+                    <h4>
+                        <b>The onsubmit event occurs when a form is submitted.</b>
+                    </h4>
+                    <pre>
+onsubmit="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#submitExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="submitExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;form onsubmit="check()"&gt;
+
+&lt;input type="submit"&gt;
+
+&lt;/form&gt;
+
+&lt;script&gt;
+
+function check(){
+
+alert("Form Submitted");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Alert Box : Form Submitted
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>9. Event Object</h3>
+                    <h4>
+                        Event Object event ke baare me information provide karta hai jaise event ka type aur target
+                        element.
+                    </h4>
+                    <h4>
+                        <b>The event object contains information about the event.</b>
+                    </h4>
+                    <pre>
+function demo(event){
+
+alert(event.type);
+
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#eventObjectExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="eventObjectExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;button onclick="demo(event)"&gt;
+
+Click
+
+&lt;/button&gt;
+
+&lt;script&gt;
+
+function demo(event){
+
+alert(event.type);
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+click
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>10. onload Event</h3>
+                    <h4>
+                        <b>onload</b> Event tab execute hota hai jab webpage ya koi element completely load ho jata hai.
+                    </h4>
+                    <h4>
+                        <b>The onload event occurs when a webpage or an element has finished loading.</b>
+                    </h4>
+                    <pre>
+onload="functionName()"
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#onloadExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+                    <div id="onloadExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+&lt;body onload="welcome()"&gt;
+
+&lt;script&gt;
+
+function welcome(){
+
+alert("Page Loaded Successfully");
+
+}
+
+&lt;/script&gt;
+
+<b>Output:</b>
+
+Alert Box : Page Loaded Successfully
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Summary Table</h3>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Event</th>
+                            <th>Purpose</th>
+                        </tr>
+                        <tr>
+                            <td>onclick</td>
+                            <td>Click an element</td>
+                        </tr>
+                        <tr>
+                            <td>ondblclick</td>
+                            <td>Double click an element</td>
+                        </tr>
+                        <tr>
+                            <td>onmouseover</td>
+                            <td>Mouse enters element</td>
+                        </tr>
+                        <tr>
+                            <td>onmouseout</td>
+                            <td>Mouse leaves element</td>
+                        </tr>
+                        <tr>
+                            <td>onkeydown</td>
+                            <td>Key is pressed</td>
+                        </tr>
+                        <tr>
+                            <td>onkeyup</td>
+                            <td>Key is released</td>
+                        </tr>
+                        <tr>
+                            <td>onchange</td>
+                            <td>Value changes</td>
+                        </tr>
+                        <tr>
+                            <td>onsubmit</td>
+                            <td>Form submission</td>
+                        </tr>
+                        <tr>
+                            <td>Event Object</td>
+                            <td>Stores event information</td>
+                        </tr>
+                        <tr>
+                            <td>onload</td>
+                            <td>Runs when the page is loaded</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Key Points</h3>
+                    <ul>
+                        <li>Events make web pages interactive.</li>
+                        <li><b>onclick</b> runs when an element is clicked.</li>
+                        <li><b>ondblclick</b> runs on double click.</li>
+                        <li><b>onmouseover</b> and <b>onmouseout</b> detect mouse movement.</li>
+                        <li><b>onkeydown</b> and <b>onkeyup</b> detect keyboard actions.</li>
+                        <li><b>onchange</b> detects value changes.</li>
+                        <li><b>onsubmit</b> runs when a form is submitted.</li>
+                        <li>The <b>event object</b> contains information about the event.</li>
+                        <li>Different events are used for different user actions.</li>
+                        <li><b>onload</b> runs when the webpage is completely loaded.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Practice Questions</h3>
+                    <ol>
+                        <li>What is an Event?</li>
+                        <li>Why are Events used in JavaScript?</li>
+                        <li>What is the use of <b>onclick</b> event?</li>
+                        <li>What is the difference between <b>onkeydown</b> and <b>onkeyup</b>?</li>
+                        <li>What is the use of <b>onchange</b> event?</li>
+                        <li>What is the use of <b>onsubmit</b> event?</li>
+                        <li>What is an Event Object?</li>
+                        <li>Write a program using <b>onclick</b> event.</li>
+                        <li>Write a program using <b>onchange</b> event.</li>
+                        <li>Write a program using <b>onsubmit</b> event.</li>
+                        <li>What is the use of the <b>onload</b> event?</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

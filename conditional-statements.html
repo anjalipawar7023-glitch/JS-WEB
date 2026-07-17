@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statements</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 25px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700;
+            margin-bottom: 30px
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            border: none
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        li {
+            line-height: 2
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>CONDITIONAL STATEMENTS</h1>
+                </div>
+                <div class="col-lg-8">
+                    <h4>
+                        Conditional Statements ka use program me decision lene ke liye kiya jata hai. Ye kisi condition
+                        ko check karte hain aur uske result ke hisaab se alag-alag code execute karte hain. Agar
+                        condition true hoti hai to ek block run hota hai, aur agar false hoti hai to doosra block run
+                        hota hai. JavaScript me <b>if</b>, <b>if...else</b>, <b>else if</b>, <b>nested if</b> aur
+                        <b>switch</b> statements ka use conditions ko handle karne ke liye kiya jata hai.
+                    </h4>
+                    <h4>
+                        <b>Conditional statements are used to make decisions in a program. They check a condition and
+                            execute different blocks of code based on whether the condition is true or false.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="conditional statements.png">
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>What is a Conditional Statement?</h3>
+                    <h4>
+                        Conditional Statement ek decision-making statement hota hai jo kisi condition ko check karta
+                        hai. Agar condition true hoti hai to ek code block execute hota hai, aur agar false hoti hai to
+                        doosra code block execute hota hai.
+                    </h4>
+                    <h4>
+                        <b>A conditional statement checks a condition and executes a block of code based on whether the
+                            condition is true or false.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Types of Conditional Statements</h3>
+                    <h4>
+                        JavaScript me alag-alag situations ko handle karne ke liye kai types ke Conditional Statements
+                        hote hain.
+                    </h4>
+                    <h4>
+                        <b>JavaScript provides different types of conditional statements for decision-making.</b>
+                    </h4>
+                    <ul>
+                        <li>if Statement</li>
+                        <li>if...else Statement</li>
+                        <li>else if Statement</li>
+                        <li>Nested if Statement</li>
+                        <li>switch Statement</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>1. if Statement</h3>
+                    <h4>
+                        <b>if</b> Statement ka use tab kiya jata hai jab hume kisi condition ke true hone par hi code
+                        execute karna ho. Agar condition false hoti hai, to <b>if</b> ke andar likha hua code execute
+                        nahi hota.
+                    </h4>
+                    <h4>
+                        <b>The if statement executes a block of code only when the specified condition is true.</b>
+                    </h4>
+                    <pre>
+if(condition){
+    // Code to execute
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#ifExample">
+                        View Examples
+                    </a>
+                    <div id="ifExample" class="collapse">
+                        <pre>
+<b>Example 1: Check Voting Eligibility</b>
+
+let age = 20;
+
+if(age >= 18){
+    document.write("You can vote");
+}
+
+<b>Output:</b>
+You can vote
+</pre>
+                        <pre>
+<b>Example 2: Check Positive Number</b>
+
+let number = 10;
+
+if(number > 0){
+    document.write("Positive Number");
+}
+
+<b>Output:</b>
+Positive Number
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>2. if...else Statement</h3>
+                    <h4>
+                        <b>if...else</b> Statement ka use tab kiya jata hai jab hume condition ke true aur false dono
+                        cases ke liye alag-alag code execute karna ho. Agar condition true hoti hai to <b>if</b> block
+                        execute hota hai, aur agar false hoti hai to <b>else</b> block execute hota hai.
+                    </h4>
+                    <h4>
+                        <b>The if...else statement executes one block of code when the condition is true and another
+                            block when the condition is false.</b>
+                    </h4>
+                    <pre>
+if(condition){
+    // Code if condition is true
+}
+else{
+    // Code if condition is false
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#ifElseExample">
+                        View Examples
+                    </a>
+                    <div id="ifElseExample" class="collapse">
+                        <pre>
+<b>Example 1: Check Voting Eligibility</b>
+
+let age = 16;
+
+if(age >= 18){
+    document.write("You can vote");
+}
+else{
+    document.write("You cannot vote");
+}
+
+<b>Output:</b>
+You cannot vote
+</pre>
+                        <pre>
+<b>Example 2: Check Even or Odd Number</b>
+
+let number = 7;
+
+if(number % 2 == 0){
+    document.write("Even Number");
+}
+else{
+    document.write("Odd Number");
+}
+
+<b>Output:</b>
+Odd Number
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>3. else if Statement</h3>
+                    <h4>
+                        <b>else if</b> Statement ka use tab kiya jata hai jab hume ek se zyada conditions check karni
+                        hoti hain. JavaScript pehle pehli condition check karta hai. Agar wo false ho jaye to next
+                        <b>else if</b> condition check karta hai. Jis condition ka result true hota hai, uska code
+                        execute ho jata hai.
+                    </h4>
+                    <h4>
+                        <b>The else if statement is used to check multiple conditions. It executes the block of the
+                            first condition that is true.</b>
+                    </h4>
+                    <pre>
+if(condition1){
+    // Code
+}
+else if(condition2){
+    // Code
+}
+else{
+    // Code
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#elseifExample">
+                        View Examples
+                    </a>
+                    <div id="elseifExample" class="collapse">
+                        <pre>
+<b>Example 1: Student Grade</b>
+
+let marks = 75;
+
+if(marks >= 90){
+    document.write("Grade A");
+}
+else if(marks >= 75){
+    document.write("Grade B");
+}
+else if(marks >= 50){
+    document.write("Grade C");
+}
+else{
+    document.write("Fail");
+}
+
+<b>Output:</b>
+Grade B
+</pre>
+                        <pre>
+<b>Example 2: Traffic Light</b>
+
+let light = "Green";
+
+if(light == "Red"){
+    document.write("Stop");
+}
+else if(light == "Yellow"){
+    document.write("Wait");
+}
+else if(light == "Green"){
+    document.write("Go");
+}
+else{
+    document.write("Invalid Signal");
+}
+
+<b>Output:</b>
+Go
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>4. Nested if Statement</h3>
+                    <h4>
+                        <b>Nested if</b> Statement ka matlab hota hai ek <b>if</b> statement ke andar doosri <b>if</b>
+                        statement likhna. Iska use tab kiya jata hai jab ek condition true hone ke baad doosri condition
+                        bhi check karni ho.
+                    </h4>
+                    <h4>
+                        <b>A nested if statement is an if statement placed inside another if statement. It is used to
+                            check multiple conditions one after another.</b>
+                    </h4>
+                    <pre>
+if(condition1){
+    if(condition2){
+        // Code
+    }
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#nestedIfExample">
+                        View Examples
+                    </a>
+                    <div id="nestedIfExample" class="collapse">
+                        <pre>
+<b>Example 1: Voting Eligibility</b>
+
+let age = 20;
+let citizen = true;
+
+if(age >= 18){
+    if(citizen){
+        document.write("Eligible to Vote");
+    }
+}
+
+<b>Output:</b>
+Eligible to Vote
+</pre>
+                        <pre>
+<b>Example 2: Student Result</b>
+
+let marks = 80;
+let attendance = 85;
+
+if(marks >= 50){
+    if(attendance >= 75){
+        document.write("Pass");
+    }
+}
+
+<b>Output:</b>
+Pass
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>5. switch Statement</h3>
+                    <h4>
+                        <b>switch</b> Statement ka use tab kiya jata hai jab hume ek hi variable ki multiple fixed
+                        values check karni hoti hain. Ye <b>if...else if</b> ka ek achha alternative hai aur code ko
+                        readable banata hai.
+                    </h4>
+                    <h4>
+                        <b>The switch statement is used to execute one block of code from multiple options based on the
+                            value of a variable or expression.</b>
+                    </h4>
+                    <pre>
+switch(expression){
+    case value1:
+        // Code
+        break;
+
+    case value2:
+        // Code
+        break;
+
+    default:
+        // Code
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#switchExample">
+                        View Examples
+                    </a>
+                    <div id="switchExample" class="collapse">
+                        <pre>
+<b>Example 1: Day of the Week</b>
+
+let day = 2;
+
+switch(day){
+    case 1:
+        document.write("Monday");
+        break;
+
+    case 2:
+        document.write("Tuesday");
+        break;
+
+    case 3:
+        document.write("Wednesday");
+        break;
+
+    default:
+        document.write("Invalid Day");
+}
+
+<b>Output:</b>
+Tuesday
+</pre>
+                        <pre>
+<b>Example 2: Grade Checker</b>
+
+let grade = "B";
+
+switch(grade){
+    case "A":
+        document.write("Excellent");
+        break;
+
+    case "B":
+        document.write("Very Good");
+        break;
+
+    case "C":
+        document.write("Good");
+        break;
+
+    default:
+        document.write("Needs Improvement");
+}
+
+<b>Output:</b>
+Very Good
+</pre>
+                        <pre>
+<b>Example 3: Simple Calculator</b>
+
+let choice = "+";
+let a = 10;
+let b = 5;
+
+switch(choice){
+    case "+":
+        document.write(a + b);
+        break;
+
+    case "-":
+        document.write(a - b);
+        break;
+
+    default:
+        document.write("Invalid Choice");
+}
+
+<b>Output:</b>
+15
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Summary Table</h3>
+                    <h4>
+                        Neeche di gayi table me sabhi Conditional Statements aur unke uses diye gaye hain.
+                    </h4>
+                    <h4>
+                        <b>The following table summarizes the different types of conditional statements and their
+                            uses.</b>
+                    </h4>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Statement</th>
+                            <th>Purpose</th>
+                        </tr>
+                        <tr>
+                            <td>if</td>
+                            <td>Executes code when the condition is true.</td>
+                        </tr>
+                        <tr>
+                            <td>if...else</td>
+                            <td>Chooses between two blocks of code.</td>
+                        </tr>
+                        <tr>
+                            <td>else if</td>
+                            <td>Checks multiple conditions.</td>
+                        </tr>
+                        <tr>
+                            <td>Nested if</td>
+                            <td>Checks one condition inside another condition.</td>
+                        </tr>
+                        <tr>
+                            <td>switch</td>
+                            <td>Selects one block from multiple options.</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Key Points</h3>
+                    <h4>
+                        Revision ke liye in important points ko yaad rakhiye.
+                    </h4>
+                    <h4>
+                        <b>Remember these important points.</b>
+                    </h4>
+                    <ul>
+                        <li>Conditional Statements are used for decision-making.</li>
+                        <li>The <b>if</b> statement executes code only when the condition is true.</li>
+                        <li>The <b>if...else</b> statement provides two possible outcomes.</li>
+                        <li>The <b>else if</b> statement is used to check multiple conditions.</li>
+                        <li>The <b>Nested if</b> statement contains one if statement inside another.</li>
+                        <li>The <b>switch</b> statement is useful for multiple fixed cases.</li>
+                        <li>Use <b>break</b> in a switch statement to stop the execution of other cases.</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Practice Questions</h3>
+                    <h4>
+                        Neeche diye gaye questions ki practice kijiye.
+                    </h4>
+                    <h4>
+                        <b>Answer the following questions.</b>
+                    </h4>
+                    <ol>
+                        <li>What is a Conditional Statement?</li>
+                        <li>What is the difference between <b>if</b> and <b>if...else</b>?</li>
+                        <li>When do we use the <b>else if</b> statement?</li>
+                        <li>What is a Nested if Statement?</li>
+                        <li>Write the syntax of the <b>switch</b> statement.</li>
+                        <li>Write a JavaScript program using the <b>if...else</b> statement.</li>
+                        <li>What is the purpose of the <b>break</b> statement in a switch statement?</li>
+                    </ol>
+                </div>
+
+            </div>
+        </div>
+    </div>
+<a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

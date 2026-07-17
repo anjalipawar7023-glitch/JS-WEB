@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOM in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <!--------Introduction------->
+                <div class="col-lg-12">
+                    <h1>BROWSER OBJECT MODEL (BOM)</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        BOM (Browser Object Model) JavaScript ko browser ke saath interact karne ki facility deta hai.
+                        Iski help se hum browser window ko control kar sakte hain, alert message dikha sakte hain, user
+                        se input le sakte hain, page ko reload ya redirect kar sakte hain aur browser ki information bhi
+                        access kar sakte hain.
+                    </h4>
+                    <h4>
+                        <b>The Browser Object Model (BOM) allows JavaScript to interact with the web browser. It
+                            provides objects and methods to control the browser window and access browser
+                            information.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="bom.png">
+                </div>
+
+                <!------------what is BOM?----------->
+                <div class="col-lg-12">
+                    <h3>What is BOM?</h3>
+                    <h4>
+                        BOM ka full form <b>Browser Object Model</b> hai. Ye JavaScript ko browser ke objects aur
+                        functions use karne ki permission deta hai.
+                    </h4>
+                    <h4>
+                        <b>BOM stands for Browser Object Model. It allows JavaScript to interact with the browser.</b>
+                    </h4>
+                </div>
+
+                <!-------why we use --------->
+                <div class="col-lg-12">
+                    <h3>Why do We Use BOM?</h3>
+                    <h4>
+                        BOM ka use browser ko control karne aur browser se related information access karne ke liye kiya
+                        jata hai.
+                    </h4>
+                    <h4>
+                        <b>BOM is used to control the browser and access browser-related information.</b>
+                    </h4>
+                    <ul>
+                        <li>Show Alert Messages</li>
+                        <li>Take User Input</li>
+                        <li>Reload Webpage</li>
+                        <li>Navigate Browser History</li>
+                        <li>Get Browser Information</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>1. Window Object</h3>
+
+                    <h4>
+                        Window Object BOM ka main object hota hai. JavaScript ke bahut se browser functions isi object
+                        ke through access kiye jate hain.
+                    </h4>
+
+                    <h4>
+                        <b>The window object is the main object of the Browser Object Model (BOM). It provides access to
+                            browser functions.</b>
+                    </h4>
+
+                    <pre>
+window.methodName();
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#windowExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="windowExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+window.alert("Hello");
+
+<b>Output:</b>
+
+Alert Box : Hello
+</pre>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>2. alert() Method</h3>
+
+                    <h4>
+                        <b>alert()</b> Method user ko message dikhane ke liye alert box open karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The alert() method displays a message in an alert box.</b>
+                    </h4>
+
+                    <pre>
+alert("Message");
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#alertExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="alertExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+alert("Welcome to JavaScript");
+
+<b>Output:</b>
+
+Alert Box : Welcome to JavaScript
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>3. prompt() Method</h3>
+
+                    <h4>
+                        <b>prompt()</b> Method user se input lene ke liye input box display karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The prompt() method displays an input box to get input from the user.</b>
+                    </h4>
+
+                    <pre>
+prompt("Message");
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#promptExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="promptExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let name = prompt("Enter Your Name");
+
+document.write(name);
+
+<b>Output:</b>
+
+User Entered Name
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>4. confirm() Method</h3>
+
+                    <h4>
+                        <b>confirm()</b> Method OK aur Cancel button ke saath confirmation box display karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The confirm() method displays a confirmation dialog box with OK and Cancel buttons.</b>
+                    </h4>
+
+                    <pre>
+confirm("Message");
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#confirmExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="confirmExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let result = confirm("Are You Sure?");
+
+document.write(result);
+
+<b>Output:</b>
+
+true (OK)
+
+false (Cancel)
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>5. setTimeout() Method</h3>
+
+                    <h4>
+                        <b>setTimeout()</b> Method specified time ke baad code ko sirf ek baar execute karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The setTimeout() method executes code once after a specified time.</b>
+                    </h4>
+
+                    <pre>
+setTimeout(function(){
+
+}, time);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#timeoutExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="timeoutExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+setTimeout(function(){
+
+alert("Hello");
+
+},2000);
+
+<b>Output:</b>
+
+Alert Box appears after 2 seconds.
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>6. setInterval() Method</h3>
+
+                    <h4>
+                        <b>setInterval()</b> Method specified time interval ke baad code ko baar-baar execute karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The setInterval() method executes code repeatedly after a specified time interval.</b>
+                    </h4>
+
+                    <pre>
+setInterval(function(){
+
+}, time);
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#intervalExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="intervalExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+setInterval(function(){
+
+console.log("Running");
+
+},1000);
+
+<b>Output:</b>
+
+Running
+
+Running
+
+Running...
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>7. location Object</h3>
+
+                    <h4>
+                        <b>location</b> Object current webpage ki URL information provide karta hai aur page ko reload
+                        ya redirect bhi kar sakta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The location object provides information about the current webpage URL.</b>
+                    </h4>
+
+                    <pre>
+location.href
+
+location.reload()
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#locationExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="locationExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+document.write(location.href);
+
+<b>Output:</b>
+
+Current Page URL
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>8. history Object</h3>
+
+                    <h4>
+                        <b>history</b> Object browser ki history ko access karne ke liye use hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>The history object is used to access the browser history.</b>
+                    </h4>
+
+                    <pre>
+history.back();
+
+history.forward();
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#historyExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="historyExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+history.back();
+
+<b>Output:</b>
+
+Moves to the previous page.
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>9. navigator Object</h3>
+
+                    <h4>
+                        <b>navigator</b> Object browser ki information provide karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The navigator object provides information about the browser.</b>
+                    </h4>
+
+                    <pre>
+navigator.userAgent
+
+navigator.language
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#navigatorExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="navigatorExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+document.write(navigator.language);
+
+<b>Output:</b>
+
+en-US
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>10. screen Object</h3>
+
+                    <h4>
+                        <b>screen</b> Object user ki screen se related information provide karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The screen object provides information about the user's screen.</b>
+                    </h4>
+
+                    <pre>
+screen.width
+
+screen.height
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#screenExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="screenExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+document.write(screen.width);
+
+<b>Output:</b>
+
+1920
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Summary Table</h3>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+                            <th>Object / Method</th>
+                            <th>Purpose</th>
+                        </tr>
+
+                        <tr>
+                            <td>window</td>
+                            <td>Main object of BOM</td>
+                        </tr>
+
+                        <tr>
+                            <td>alert()</td>
+                            <td>Displays an alert message</td>
+                        </tr>
+
+                        <tr>
+                            <td>prompt()</td>
+                            <td>Gets input from the user</td>
+                        </tr>
+
+                        <tr>
+                            <td>confirm()</td>
+                            <td>Displays a confirmation box</td>
+                        </tr>
+
+                        <tr>
+                            <td>setTimeout()</td>
+                            <td>Runs code once after a specified time</td>
+                        </tr>
+
+                        <tr>
+                            <td>setInterval()</td>
+                            <td>Runs code repeatedly after a specified time</td>
+                        </tr>
+
+                        <tr>
+                            <td>location</td>
+                            <td>Provides URL information</td>
+                        </tr>
+
+                        <tr>
+                            <td>history</td>
+                            <td>Accesses browser history</td>
+                        </tr>
+
+                        <tr>
+                            <td>navigator</td>
+                            <td>Provides browser information</td>
+                        </tr>
+
+                        <tr>
+                            <td>screen</td>
+                            <td>Provides screen information</td>
+                        </tr>
+
+                    </table>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Key Points</h3>
+
+                    <ul>
+
+                        <li>BOM stands for <b>Browser Object Model</b>.</li>
+
+                        <li>The <b>window</b> object is the main object of BOM.</li>
+
+                        <li><b>alert()</b> displays a message box.</li>
+
+                        <li><b>prompt()</b> takes input from the user.</li>
+
+                        <li><b>confirm()</b> displays OK and Cancel buttons.</li>
+
+                        <li><b>setTimeout()</b> runs code only once after a specified time.</li>
+
+                        <li><b>setInterval()</b> runs code repeatedly after a specified time.</li>
+
+                        <li><b>location</b> provides information about the current webpage.</li>
+
+                        <li><b>history</b> is used to navigate browser history.</li>
+
+                        <li><b>navigator</b> and <b>screen</b> provide browser and screen information.</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Practice Questions</h3>
+
+                    <ol>
+
+                        <li>What is BOM?</li>
+
+                        <li>What is the Window Object?</li>
+
+                        <li>Why is BOM used in JavaScript?</li>
+
+                        <li>What is the difference between <b>alert()</b>, <b>prompt()</b>, and <b>confirm()</b>?</li>
+
+                        <li>What is the use of <b>setTimeout()</b>?</li>
+
+                        <li>What is the use of <b>setInterval()</b>?</li>
+
+                        <li>What does the <b>location</b> object do?</li>
+
+                        <li>What is the use of the <b>history</b> object?</li>
+
+                        <li>What information does the <b>navigator</b> object provide?</li>
+
+                        <li>Write a program using <b>alert()</b> or <b>prompt()</b>.</li>
+
+                    </ol>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+<a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

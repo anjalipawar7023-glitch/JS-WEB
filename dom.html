@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM in JavaScript</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      font-family: Poppins, sans-serif;
+      background: #f5f7fb
+    }
+
+    .col-lg-8 {
+      padding-top: 30px;
+    }
+
+    .section1 {
+      padding: 60px 0
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+    }
+
+    h1 {
+      text-align: center;
+      color: #f7690a;
+      font-weight: 700
+    }
+
+    h3 {
+      color: #1f3b73;
+      border-left: 5px solid #f7690a;
+      padding-left: 12px;
+      margin-top: 35px
+    }
+
+    h4 {
+      color: #555;
+      line-height: 1.9
+    }
+
+    pre {
+      background: #1f2937;
+      color: #fff;
+      padding: 15px;
+      border-radius: 10px
+    }
+
+    table th {
+      background: #f7690a;
+      color: #fff;
+      text-align: center
+    }
+
+    table td {
+      text-align: center
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px
+    }
+
+    li {
+      line-height: 2
+    }
+    .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+  </style>
+</head>
+
+<body>
+  <div class="section1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-12">
+          <h1>DOM IN JAVASCRIPT</h1>
+        </div>
+
+        <div class="col-lg-8">
+          <h4>
+            DOM (Document Object Model) HTML webpage ka tree structure hota hai jise browser automatically create karta
+            hai. JavaScript DOM ki help se HTML elements ko access, change, add ya remove kar sakta hai. DOM ki wajah se
+            website bina page reload kiye interactive aur dynamic ban jati hai.
+          </h4>
+
+          <h4>
+            <b>The Document Object Model (DOM) is a tree structure of an HTML document. It allows JavaScript to access,
+              modify, add, or remove HTML elements dynamically.</b>
+          </h4>
+        </div>
+
+        <div class="col-lg-4">
+          <img src="dom.png">
+        </div>
+
+        <div class="col-lg-12">
+          <div class="col-lg-12">
+
+            <h3>What is DOM?</h3>
+
+            <h4>
+              DOM browser dwara banaya gaya HTML document ka tree structure hota hai. JavaScript isi structure ki help
+              se webpage ke elements ko control karta hai.
+            </h4>
+
+            <h4>
+              <b>DOM is a tree structure created by the browser. JavaScript uses the DOM to work with HTML elements.</b>
+            </h4>
+
+          </div>
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>DOM Tree</h3>
+
+          <h4>
+            DOM HTML page ko parent aur child nodes ke form me represent karta hai.
+          </h4>
+
+          <h4>
+            <b>The DOM represents an HTML page as a tree of parent and child nodes.</b>
+          </h4>
+
+          <pre>
+Document
+   |
+  html
+ /    \
+head  body
+        |
+      h1  p  div
+</pre>
+
+        </div>
+
+        <div class="col-lg-12">
+          <h4>
+            JavaScript me HTML elements ko select karne ke liye alag-alag methods available hain.
+          </h4>
+
+          <h4>
+            <b>JavaScript provides different methods to select HTML elements.</b>
+          </h4>
+          <table class="table table-bordered">
+            <tr>
+              <th>Method</th>
+              <th>Purpose</th>
+            </tr>
+            <tr>
+              <td>getElementById()</td>
+              <td>Select by id</td>
+            </tr>
+            <tr>
+              <td>getElementsByClassName()</td>
+              <td>Select by class</td>
+            </tr>
+            <tr>
+              <td>getElementsByTagName()</td>
+              <td>Select by tag</td>
+            </tr>
+            <tr>
+              <td>querySelector()</td>
+              <td>Select first matching element</td>
+            </tr>
+            <tr>
+              <td>querySelectorAll()</td>
+              <td>Select all matching elements</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>1. getElementById()</h3>
+
+          <h4>
+            <b>getElementById()</b> Method kisi element ko uski <b>id</b> ki help se select karta hai.
+          </h4>
+
+          <h4>
+            <b>The getElementById() method selects an element using its id.</b>
+          </h4>
+
+          <pre>
+document.getElementById("id");
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#idExample">
+            View Examples
+          </a>
+
+          <div id="idExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;h1 id="title"&gt;Hello&lt;/h1&gt;
+
+let heading=document.getElementById("title");
+
+heading.innerHTML="Welcome";
+
+<b>Output:</b>
+
+Welcome
+</pre>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>2. getElementsByClassName()</h3>
+
+          <h4>
+            <b>getElementsByClassName()</b> Method class name ke basis par elements select karta hai.
+          </h4>
+
+          <h4>
+            <b>The getElementsByClassName() method selects elements by class name.</b>
+          </h4>
+
+          <pre>
+document.getElementsByClassName("className");
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#classExample">
+            View Examples
+          </a>
+
+          <div id="classExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;p class="text"&gt;Hello&lt;/p&gt;
+
+let x=document.getElementsByClassName("text");
+
+document.write(x.length);
+
+<b>Output:</b>
+
+1
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>3. getElementsByTagName()</h3>
+
+          <h4>
+            <b>getElementsByTagName()</b> Method tag name ke basis par elements select karta hai.
+          </h4>
+
+          <h4>
+            <b>The getElementsByTagName() method selects elements by tag name.</b>
+          </h4>
+
+          <pre>
+document.getElementsByTagName("tag");
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#tagExample">
+            View Examples
+          </a>
+
+          <div id="tagExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;p&gt;One&lt;/p&gt;
+
+&lt;p&gt;Two&lt;/p&gt;
+
+let p=document.getElementsByTagName("p");
+
+document.write(p.length);
+
+<b>Output:</b>
+
+2
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>4. querySelector()</h3>
+
+          <h4>
+            <b>querySelector()</b> Method pehla matching element select karta hai.
+          </h4>
+
+          <h4>
+            <b>The querySelector() method selects the first matching element.</b>
+          </h4>
+
+          <pre>
+document.querySelector(selector);
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#queryExample">
+            View Examples
+          </a>
+
+          <div id="queryExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;p&gt;Hello&lt;/p&gt;
+
+let p=document.querySelector("p");
+
+p.style.color="red";
+
+<b>Output:</b>
+
+Text color becomes red.
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>5. querySelectorAll()</h3>
+
+          <h4>
+            <b>querySelectorAll()</b> Method matching elements ko select karta hai.
+          </h4>
+
+          <h4>
+            <b>The querySelectorAll() method selects all matching elements.</b>
+          </h4>
+
+          <pre>
+document.querySelectorAll(selector);
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#queryAllExample">
+            View Examples
+          </a>
+
+          <div id="queryAllExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;p&gt;One&lt;/p&gt;
+
+&lt;p&gt;Two&lt;/p&gt;
+
+let p=document.querySelectorAll("p");
+
+document.write(p.length);
+
+<b>Output:</b>
+
+2
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>5. querySelectorAll()</h3>
+
+          <h4>
+            <b>querySelectorAll()</b> Method matching elements ko select karta hai.
+          </h4>
+
+          <h4>
+            <b>The querySelectorAll() method selects all matching elements.</b>
+          </h4>
+
+          <pre>
+document.querySelectorAll(selector);
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#queryAllExample">
+            View Examples
+          </a>
+
+          <div id="queryAllExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;p&gt;One&lt;/p&gt;
+
+&lt;p&gt;Two&lt;/p&gt;
+
+let p=document.querySelectorAll("p");
+
+document.write(p.length);
+
+<b>Output:</b>
+
+2
+</pre>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>6. Change HTML Content</h3>
+
+          <h4>
+            <b>innerHTML</b> Property element ke HTML content ko change karti hai.
+          </h4>
+
+          <h4>
+            <b>The innerHTML property changes the HTML content of an element.</b>
+          </h4>
+
+          <pre>
+element.innerHTML="Text";
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#innerExample">
+            View Examples
+          </a>
+
+          <div id="innerExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;h1 id="demo"&gt;Hello&lt;/h1&gt;
+
+document.getElementById("demo").innerHTML="Welcome";
+
+<b>Output:</b>
+
+Welcome
+</pre>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>7. textContent Property</h3>
+
+          <h4>
+            <b>textContent</b> Property sirf text ko change karti hai.
+          </h4>
+
+          <h4>
+            <b>The textContent property changes only the text of an element.</b>
+          </h4>
+
+          <pre>
+element.textContent="Text";
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#textExample">
+            View Examples
+          </a>
+
+          <div id="textExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;p id="demo"&gt;HTML&lt;/p&gt;
+
+document.getElementById("demo").textContent="JavaScript";
+
+<b>Output:</b>
+
+JavaScript
+</pre>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>8. Change CSS</h3>
+
+          <h4>
+            JavaScript ki help se CSS properties change ki ja sakti hain.
+          </h4>
+
+          <h4>
+            <b>JavaScript can change CSS properties of HTML elements.</b>
+          </h4>
+
+          <pre>
+element.style.property="value";
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#cssExample">
+            View Examples
+          </a>
+
+          <div id="cssExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;p id="demo"&gt;Hello&lt;/p&gt;
+
+let p=document.getElementById("demo");
+
+p.style.color="blue";
+
+p.style.background="yellow";
+
+<b>Output:</b>
+
+Blue text with yellow background
+</pre>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>9. Create an Element</h3>
+
+          <h4>
+            <b>createElement()</b> Method naya HTML element create karta hai.
+          </h4>
+
+          <h4>
+            <b>The createElement() method creates a new HTML element.</b>
+          </h4>
+
+          <pre>
+document.createElement("tag");
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#createElementExample">
+            View Examples
+          </a>
+
+          <div id="createElementExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+let p=document.createElement("p");
+
+p.innerHTML="New Paragraph";
+
+document.body.appendChild(p);
+
+<b>Output:</b>
+
+New Paragraph
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>10. Remove an Element</h3>
+
+          <h4>
+            <b>remove()</b> Method HTML element ko webpage se remove karta hai.
+          </h4>
+
+          <h4>
+            <b>The remove() method removes an HTML element from the page.</b>
+          </h4>
+
+          <pre>
+element.remove();
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#removeExample">
+            View Examples
+          </a>
+
+          <div id="removeExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+&lt;div id="box"&gt;Hello&lt;/div&gt;
+
+document.getElementById("box").remove();
+
+<b>Output:</b>
+
+The element is removed.
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>Summary Table</h3>
+
+          <table class="table table-bordered">
+
+            <tr>
+              <th>Method / Property</th>
+              <th>Purpose</th>
+            </tr>
+
+            <tr>
+              <td>getElementById()</td>
+              <td>Select element by id</td>
+            </tr>
+
+            <tr>
+              <td>getElementsByClassName()</td>
+              <td>Select elements by class name</td>
+            </tr>
+
+            <tr>
+              <td>getElementsByTagName()</td>
+              <td>Select elements by tag name</td>
+            </tr>
+
+            <tr>
+              <td>querySelector()</td>
+              <td>Select first matching element</td>
+            </tr>
+
+            <tr>
+              <td>querySelectorAll()</td>
+              <td>Select all matching elements</td>
+            </tr>
+
+            <tr>
+              <td>innerHTML</td>
+              <td>Change HTML content</td>
+            </tr>
+
+            <tr>
+              <td>textContent</td>
+              <td>Change text content</td>
+            </tr>
+
+            <tr>
+              <td>style</td>
+              <td>Change CSS properties</td>
+            </tr>
+
+            <tr>
+              <td>createElement()</td>
+              <td>Create a new HTML element</td>
+            </tr>
+
+            <tr>
+              <td>remove()</td>
+              <td>Remove an HTML element</td>
+            </tr>
+
+          </table>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>Key Points</h3>
+
+          <ul>
+
+            <li>DOM stands for <b>Document Object Model</b>.</li>
+
+            <li>DOM connects JavaScript with HTML.</li>
+
+            <li>JavaScript can access HTML elements using DOM methods.</li>
+
+            <li><b>getElementById()</b> selects an element by its id.</li>
+
+            <li><b>querySelector()</b> selects the first matching element.</li>
+
+            <li><b>innerHTML</b> changes HTML content.</li>
+
+            <li><b>textContent</b> changes only the text of an element.</li>
+
+            <li>JavaScript can change CSS using the <b>style</b> property.</li>
+
+            <li><b>createElement()</b> creates a new HTML element.</li>
+
+            <li><b>remove()</b> removes an HTML element from the page.</li>
+
+          </ul>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>Practice Questions</h3>
+
+          <ol>
+
+            <li>What is DOM?</li>
+
+            <li>Why is DOM used in JavaScript?</li>
+
+            <li>What is the difference between <b>getElementById()</b> and <b>querySelector()</b>?</li>
+
+            <li>What does <b>getElementsByClassName()</b> return?</li>
+
+            <li>What is the use of <b>querySelectorAll()</b>?</li>
+
+            <li>What is the difference between <b>innerHTML</b> and <b>textContent</b>?</li>
+
+            <li>How do you change the CSS of an HTML element using JavaScript?</li>
+
+            <li>What is the purpose of <b>createElement()</b>?</li>
+
+            <li>How do you remove an HTML element using JavaScript?</li>
+
+            <li>Write a program that changes the text of an HTML heading using DOM.</li>
+
+          </ol>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+<!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- Latest compiled JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

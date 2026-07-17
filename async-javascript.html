@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Async JavaScript</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      font-family: Poppins, sans-serif;
+      background: #f5f7fb
+    }
+
+    .section1 {
+      padding: 60px 0
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+    }
+
+    h1 {
+      text-align: center;
+      color: #f7690a;
+      font-weight: 700
+    }
+
+    h3 {
+      color: #1f3b73;
+      border-left: 5px solid #f7690a;
+      padding-left: 12px;
+      margin-top: 35px
+    }
+
+    h4 {
+      color: #555;
+      line-height: 1.9
+    }
+
+    pre {
+      background: #1f2937;
+      color: #fff;
+      padding: 15px;
+      border-radius: 10px
+    }
+
+    .table th {
+      background: #f7690a;
+      color: #fff;
+      text-align: center
+    }
+
+    .table td {
+      text-align: center
+    }
+
+    img {
+      width: 100%;
+      border-radius: 15px
+    }
+
+    li {
+      line-height: 2
+    }
+
+    .col-lg-8 {
+      padding-top: 30px;
+    }
+    .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+  </style>
+</head>
+
+<body>
+  <div class="section1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-12">
+          <h1>ASYNC JAVASCRIPT</h1>
+        </div>
+
+        <div class="col-lg-8">
+          <h4>
+            Asynchronous JavaScript ek technique hai jo long time lene wale tasks ko background me run karti hai bina
+            baaki program ko roke. Iski help se data server se fetch karna, files read karna aur APIs se information
+            lena easy ho jata hai. JavaScript me Callback, Promise, Async/Await aur Fetch API asynchronous programming
+            ke important concepts hain.
+          </h4>
+
+          <h4>
+            <b>Asynchronous JavaScript allows long-running tasks to execute without stopping the rest of the program. It
+              improves performance and makes web applications more responsive.</b>
+          </h4>
+        </div>
+        <div class="col-lg-4">
+          <img src="async.png" class="img-responsive">
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>What is Asynchronous JavaScript?</h3>
+
+          <h4>
+            Asynchronous JavaScript aise tasks ko background me execute karti hai jo complete hone me time lete hain,
+            jabki baaki code normal tarike se chalta rehta hai.
+          </h4>
+
+          <h4>
+            <b>Asynchronous JavaScript allows time-consuming tasks to run in the background without blocking the
+              program.</b>
+          </h4>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>Why do We Use Async JavaScript?</h3>
+
+          <h4>
+            Async JavaScript ka use website ko fast aur responsive banane ke liye kiya jata hai.
+          </h4>
+
+          <h4>
+            <b>Async JavaScript is used to improve website performance and user experience.</b>
+          </h4>
+
+          <ul>
+
+            <li>Fetch Data from Server</li>
+
+            <li>Read Files</li>
+
+            <li>Handle API Requests</li>
+
+            <li>Run Background Tasks</li>
+
+            <li>Improve Performance</li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="col-lg-12">
+
+          <h3>1. Synchronous vs Asynchronous</h3>
+
+          <h4>
+            Synchronous code ek-ek line ko sequence me execute karta hai, jabki Asynchronous code time lene wale tasks
+            ko background me run karta hai aur baaki code ko continue hone deta hai.
+          </h4>
+
+          <h4>
+            <b>Synchronous code runs line by line, while asynchronous code allows long-running tasks to execute without
+              blocking the program.</b>
+          </h4>
+
+          <table class="table table-bordered">
+
+            <tr>
+              <th>Synchronous</th>
+              <th>Asynchronous</th>
+            </tr>
+
+            <tr>
+              <td>Runs line by line</td>
+              <td>Runs tasks in background</td>
+            </tr>
+
+            <tr>
+              <td>Waits for previous task</td>
+              <td>Does not wait</td>
+            </tr>
+
+            <tr>
+              <td>Slower for long tasks</td>
+              <td>Better performance</td>
+            </tr>
+
+          </table>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#syncExample">
+            <span class="glyphicon glyphicon-eye-open"></span> View Examples
+          </a>
+
+          <div id="syncExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+// Synchronous
+
+console.log("One");
+
+console.log("Two");
+
+console.log("Three");
+
+<b>Output:</b>
+
+One
+
+Two
+
+Three
+</pre>
+
+            <pre>
+<b>Example</b>
+
+// Asynchronous
+
+console.log("One");
+
+setTimeout(function(){
+
+console.log("Two");
+
+},2000);
+
+console.log("Three");
+
+<b>Output:</b>
+
+One
+
+Three
+
+Two
+</pre>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>2. Callback Function</h3>
+
+          <h4>
+            Callback Function ek function hota hai jo kisi dusre function ko argument ke roop me pass kiya jata hai aur
+            baad me execute hota hai.
+          </h4>
+
+          <h4>
+            <b>A callback function is a function passed as an argument to another function and executed later.</b>
+          </h4>
+
+          <pre>
+functionName(callback);
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#callbackExample">
+            <span class="glyphicon glyphicon-eye-open"></span> View Examples
+          </a>
+
+          <div id="callbackExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+function greet(name){
+
+document.write("Hello " + name);
+
+}
+
+function process(callback){
+
+callback("Anjali");
+
+}
+
+process(greet);
+
+<b>Output:</b>
+
+Hello Anjali
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>3. Callback Hell</h3>
+
+          <h4>
+            Jab bahut saare callbacks ek dusre ke andar likhe jate hain to code complex aur difficult ho jata hai. Is
+            situation ko Callback Hell kehte hain.
+          </h4>
+
+          <h4>
+            <b>Callback Hell occurs when multiple callbacks are nested inside each other, making the code difficult to
+              read.</b>
+          </h4>
+
+          <pre>
+callback(){
+
+callback(){
+
+}
+
+}
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#callbackHellExample">
+            <span class="glyphicon glyphicon-eye-open"></span> View Examples
+          </a>
+
+          <div id="callbackHellExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+login(function(){
+
+getProfile(function(){
+
+getPosts(function(){
+
+console.log("Done");
+
+});
+
+});
+
+});
+
+<b>Output:</b>
+
+Done
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+          <h3>Promise</h3>
+          <h4>A Promise represents a task that may complete in the future. It has three states: Pending, Fulfilled, and
+            Rejected.</h4>
+          <pre>
+let promise = new Promise(function(resolve,reject){
+   resolve("Success");
+});
+
+promise.then(result => console.log(result));
+</pre>
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>5. Promise Methods</h3>
+
+          <h4>
+            Promise ke result ko handle karne ke liye <b>.then()</b>, <b>.catch()</b> aur <b>.finally()</b> methods use
+            ki jati hain.
+          </h4>
+
+          <h4>
+            <b>Promise methods are used to handle successful results, errors, and final execution.</b>
+          </h4>
+
+          <table class="table table-bordered">
+
+            <tr>
+
+              <th>Method</th>
+
+              <th>Purpose</th>
+
+            </tr>
+
+            <tr>
+
+              <td>.then()</td>
+
+              <td>Runs when promise is fulfilled</td>
+
+            </tr>
+
+            <tr>
+
+              <td>.catch()</td>
+
+              <td>Handles errors</td>
+
+            </tr>
+
+            <tr>
+
+              <td>.finally()</td>
+
+              <td>Runs after promise completes</td>
+
+            </tr>
+
+          </table>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#promiseMethodExample">
+            <span class="glyphicon glyphicon-eye-open"></span> View Examples
+          </a>
+
+          <div id="promiseMethodExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+promise
+
+.then(function(){
+
+console.log("Success");
+
+})
+
+.catch(function(){
+
+console.log("Error");
+
+})
+
+.finally(function(){
+
+console.log("Completed");
+
+});
+
+<b>Output:</b>
+
+Success
+
+Completed
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>6. Async / Await</h3>
+
+          <h4>
+            <b>async</b> aur <b>await</b> asynchronous code ko simple aur easy-to-read banate hain.
+          </h4>
+
+          <h4>
+            <b>Async and Await make asynchronous code easier to read and write.</b>
+          </h4>
+
+          <pre>
+async function name(){
+
+}
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#asyncExample">
+            <span class="glyphicon glyphicon-eye-open"></span> View Examples
+          </a>
+
+          <div id="asyncExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+async function show(){
+
+return "Hello";
+
+}
+
+show().then(function(result){
+
+document.write(result);
+
+});
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>7. Fetch API</h3>
+
+          <h4>
+            <b>Fetch API</b> server ya API se data lene ke liye use ki jati hai.
+          </h4>
+
+          <h4>
+            <b>The Fetch API is used to get data from a server or an API.</b>
+          </h4>
+
+          <pre>
+fetch(url)
+</pre>
+
+          <a class="example-btn btn btn-warning" data-toggle="collapse" href="#fetchExample">
+            <span class="glyphicon glyphicon-eye-open"></span> View Examples
+          </a>
+
+          <div id="fetchExample" class="collapse">
+
+            <pre>
+<b>Example</b>
+
+fetch("https://jsonplaceholder.typicode.com/users")
+
+.then(response => response.json())
+
+.then(data => console.log(data));
+
+<b>Output:</b>
+
+User Data
+</pre>
+
+          </div>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>Summary Table</h3>
+
+          <table class="table table-bordered">
+
+            <tr>
+              <th>Concept</th>
+              <th>Purpose</th>
+            </tr>
+
+            <tr>
+              <td>Synchronous</td>
+              <td>Runs code line by line</td>
+            </tr>
+
+            <tr>
+              <td>Asynchronous</td>
+              <td>Runs long tasks without blocking the program</td>
+            </tr>
+
+            <tr>
+              <td>Callback Function</td>
+              <td>Executes a function later</td>
+            </tr>
+
+            <tr>
+              <td>Callback Hell</td>
+              <td>Too many nested callbacks</td>
+            </tr>
+
+            <tr>
+              <td>Promise</td>
+              <td>Handles asynchronous operations</td>
+            </tr>
+
+            <tr>
+              <td>.then()</td>
+              <td>Runs when Promise is fulfilled</td>
+            </tr>
+
+            <tr>
+              <td>.catch()</td>
+              <td>Handles Promise errors</td>
+            </tr>
+
+            <tr>
+              <td>.finally()</td>
+              <td>Runs after Promise completion</td>
+            </tr>
+
+            <tr>
+              <td>Async / Await</td>
+              <td>Simplifies asynchronous code</td>
+            </tr>
+
+            <tr>
+              <td>Fetch API</td>
+              <td>Gets data from a server</td>
+            </tr>
+
+          </table>
+
+        </div>
+        <div class="col-lg-12">
+
+          <h3>Key Points</h3>
+
+          <ul>
+
+            <li>Async JavaScript executes long-running tasks without blocking the program.</li>
+
+            <li>Synchronous code runs one statement at a time.</li>
+
+            <li>Callbacks execute functions after another task finishes.</li>
+
+            <li>Too many nested callbacks create <b>Callback Hell</b>.</li>
+
+            <li>Promises make asynchronous code cleaner and easier to manage.</li>
+
+            <li><b>.then()</b>, <b>.catch()</b>, and <b>.finally()</b> are Promise methods.</li>
+
+            <li><b>Async / Await</b> provides a simple way to work with Promises.</li>
+
+            <li><b>Fetch API</b> is used to retrieve data from servers and APIs.</li>
+
+            <li>Async programming improves website performance and user experience.</li>
+
+          </ul>
+
+        </div>
+
+        <div class="col-lg-12">
+
+          <h3>Practice Questions</h3>
+
+          <ol>
+
+            <li>What is Asynchronous JavaScript?</li>
+
+            <li>What is the difference between Synchronous and Asynchronous programming?</li>
+
+            <li>What is a Callback Function?</li>
+
+            <li>What is Callback Hell?</li>
+
+            <li>What is a Promise?</li>
+
+            <li>What are the three states of a Promise?</li>
+
+            <li>What is the purpose of <b>.then()</b>, <b>.catch()</b>, and <b>.finally()</b>?</li>
+
+            <li>What is the use of <b>async</b> and <b>await</b>?</li>
+
+            <li>What is the Fetch API?</li>
+
+            <li>Write a program using the Fetch API.</li>
+
+          </ol>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+<a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+
+
+  <!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- Latest compiled JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

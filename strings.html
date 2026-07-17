@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strings in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+
+        .home-btn {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 55px;
+            height: 55px;
+            background: #f7690a;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 24px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+            z-index: 9999;
+            transition: all .3s ease;
+        }
+
+        .home-btn:hover {
+            background: #e65c00;
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-5px) scale(1.08);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, .35);
+        }
+
+        .home-btn:focus {
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>STRINGS IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        String JavaScript ka ek data type hai jiska use text ko store karne ke liye kiya jata hai.
+                        String me letters, words, numbers aur special characters bhi ho sakte hain. String ko single
+                        quotes (' '), double quotes (" ") ya backticks (` `) ke andar likha jata hai. JavaScript me
+                        strings par bahut saare methods available hote hain jinse hum text ko search, modify aur
+                        manipulate kar sakte hain.
+                    </h4>
+
+                    <h4>
+                        <b>A string is a data type used to store text. It can contain letters, numbers, symbols, and
+                            spaces. Strings are written inside single quotes, double quotes, or backticks.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="strings.png">
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>What is a String?</h3>
+
+                    <h4>
+                        String characters ka collection hota hai jo text ko represent karta hai. JavaScript me string ko
+                        quotes ke andar likha jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>A string is a sequence of characters used to represent text.</b>
+                    </h4>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Why do We Use Strings?</h3>
+
+                    <h4>
+                        String ka use names, addresses, messages aur kisi bhi text data ko store aur display karne ke
+                        liye kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>Strings are used to store and manipulate text data.</b>
+                    </h4>
+
+                    <ul>
+
+                        <li>Store Names</li>
+
+                        <li>Store Messages</li>
+
+                        <li>Store Addresses</li>
+
+                        <li>Display Text</li>
+
+                        <li>Manipulate Text</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Advantages of Strings</h3>
+
+                    <h4>
+                        Strings ki help se text data ko easily store aur modify kiya ja sakta hai.
+                    </h4>
+
+                    <h4>
+                        <b>Strings make text handling simple and efficient.</b>
+                    </h4>
+
+                    <ul>
+
+                        <li>Easy to Store Text</li>
+
+                        <li>Easy to Modify</li>
+
+                        <li>Easy to Search</li>
+
+                        <li>Easy to Compare</li>
+
+                        <li>Easy to Display</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Types of Strings</h3>
+
+                    <h4>
+                        JavaScript me string ko teen tarike se likha ja sakta hai.
+                    </h4>
+
+                    <h4>
+                        <b>JavaScript supports three ways to create strings.</b>
+                    </h4>
+
+                    <ul>
+
+                        <li>Single Quotes (' ')</li>
+
+                        <li>Double Quotes (" ")</li>
+
+                        <li>Template Literals (` `)</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>1. Creating a String</h3>
+
+                    <h4>
+                        String ko single quotes (' '), double quotes (" ") ya backticks (` `) ke andar likha jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>A string can be created using single quotes, double quotes, or backticks.</b>
+                    </h4>
+
+                    <pre>
+let str = "Hello";
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#createString">
+                        View Examples
+                    </a>
+
+                    <div id="createString" class="collapse">
+
+                        <pre>
+<b>Example 1: Double Quotes</b>
+
+let name = "Anjali";
+
+document.write(name);
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                        <pre>
+<b>Example 2: Single Quotes</b>
+
+let city = 'Delhi';
+
+document.write(city);
+
+<b>Output:</b>
+
+Delhi
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>2. length Property</h3>
+
+                    <h4>
+                        <b>length</b> Property string me total characters ki sankhya batati hai.
+                    </h4>
+
+                    <h4>
+                        <b>The length property returns the total number of characters in a string.</b>
+                    </h4>
+
+                    <pre>
+string.length
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#lengthString">
+                        View Examples
+                    </a>
+
+                    <div id="lengthString" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let text="JavaScript";
+
+document.write(text.length);
+
+<b>Output:</b>
+
+10
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let name="Anjali";
+
+document.write(name.length);
+
+<b>Output:</b>
+
+6
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>3. Accessing Characters</h3>
+
+                    <h4>
+                        String ke characters ko unke index number ki help se access kiya jata hai. JavaScript me index
+                        <b>0</b> se start hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>Characters in a string are accessed using their index number. The first index starts from
+                            0.</b>
+                    </h4>
+
+                    <pre>
+string[index]
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#accessString">
+                        View Examples
+                    </a>
+
+                    <div id="accessString" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let text = "JavaScript";
+
+document.write(text[0]);
+
+<b>Output:</b>
+
+J
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let text = "JavaScript";
+
+document.write(text[4]);
+
+<b>Output:</b>
+
+S
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>4. String Concatenation</h3>
+
+                    <h4>
+                        Concatenation ka matlab do ya do se zyada strings ko jodna hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>String concatenation means joining two or more strings.</b>
+                    </h4>
+
+                    <pre>
+string1 + string2
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#concatString">
+                        View Examples
+                    </a>
+
+                    <div id="concatString" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let first="Hello ";
+
+let second="World";
+
+document.write(first+second);
+
+<b>Output:</b>
+
+Hello World
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let fname="Anjali";
+
+let lname=" Pawar";
+
+document.write(fname+lname);
+
+<b>Output:</b>
+
+Anjali Pawar
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>5. toUpperCase() Method</h3>
+
+                    <h4>
+                        <b>toUpperCase()</b> Method string ko uppercase letters me convert karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The toUpperCase() method converts a string to uppercase.</b>
+                    </h4>
+
+                    <pre>
+string.toUpperCase()
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#upperExample">
+                        View Examples
+                    </a>
+
+                    <div id="upperExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let text="javascript";
+
+document.write(text.toUpperCase());
+
+<b>Output:</b>
+
+JAVASCRIPT
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>6. toLowerCase() Method</h3>
+
+                    <h4>
+                        <b>toLowerCase()</b> Method string ko lowercase letters me convert karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The toLowerCase() method converts a string to lowercase.</b>
+                    </h4>
+
+                    <pre>
+string.toLowerCase()
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#lowerExample">
+                        View Examples
+                    </a>
+
+                    <div id="lowerExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let text="JAVASCRIPT";
+
+document.write(text.toLowerCase());
+
+<b>Output:</b>
+
+javascript
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>7. trim() Method</h3>
+
+                    <h4>
+                        <b>trim()</b> Method string ke start aur end ke extra spaces remove karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The trim() method removes extra spaces from both ends of a string.</b>
+                    </h4>
+
+                    <pre>
+string.trim()
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#trimExample">
+                        View Examples
+                    </a>
+
+                    <div id="trimExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let text=" JavaScript ";
+
+document.write(text.trim());
+
+<b>Output:</b>
+
+JavaScript
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>8. charAt() Method</h3>
+
+                    <h4>
+                        <b>charAt()</b> Method kisi specific index par maujood character ko return karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The charAt() method returns the character at a specified index.</b>
+                    </h4>
+
+                    <pre>
+string.charAt(index)
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#charAtExample">
+                        View Examples
+                    </a>
+
+                    <div id="charAtExample" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let text = "JavaScript";
+
+document.write(text.charAt(0));
+
+<b>Output:</b>
+
+J
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let text = "JavaScript";
+
+document.write(text.charAt(4));
+
+<b>Output:</b>
+
+S
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>9. indexOf() Method</h3>
+
+                    <h4>
+                        <b>indexOf()</b> Method string me kisi character ya word ka first index return karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>The indexOf() method returns the first index of a specified value.</b>
+                    </h4>
+
+                    <pre>
+string.indexOf(value)
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#indexString">
+                        View Examples
+                    </a>
+
+                    <div id="indexString" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+let text="JavaScript";
+
+document.write(text.indexOf("S"));
+
+<b>Output:</b>
+
+4
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>10. includes() Method</h3>
+                    <h4>
+                        <b>includes()</b> Method check karta hai ki string me diya gaya text present hai ya nahi.
+                    </h4>
+                    <h4>
+                        <b>The includes() method checks whether a string contains a specified value.</b>
+                    </h4>
+                    <pre>
+string.includes(value)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#includeString">
+                        View Examples
+                    </a>
+                    <div id="includeString" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="JavaScript";
+
+document.write(text.includes("Script"));
+
+<b>Output:</b>
+
+true
+                        </pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>11. substring() Method</h3>
+                    <h4>
+                        <b>substring()</b> Method string ka selected part return karta hai.
+                    </h4>
+                    <h4>
+                        <b>The substring() method returns a selected part of a string.</b>
+                    </h4>
+                    <pre>
+string.substring(start,end)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#substringExample">
+                        View Examples
+                    </a>
+                    <div id="substringExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="JavaScript";
+
+document.write(text.substring(0,4));
+
+<b>Output:</b>
+
+Java
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>12. slice() Method</h3>
+                    <h4>
+                        <b>slice()</b> Method string ka selected part return karta hai.
+                    </h4>
+                    <h4>
+                        <b>The slice() method extracts a part of a string.</b>
+                    </h4>
+                    <pre>
+string.slice(start,end)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#sliceString">
+                        View Examples
+                    </a>
+                    <div id="sliceString" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="JavaScript";
+
+document.write(text.slice(4));
+
+<b>Output:</b>
+
+Script
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>13. replace() Method</h3>
+                    <h4>
+                        <b>replace()</b> Method string ke ek word ko dusre word se replace karta hai.
+                    </h4>
+                    <h4>
+                        <b>The replace() method replaces a specified value with another value.</b>
+                    </h4>
+                    <pre>
+string.replace(old,new)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#replaceExample">
+                        View Examples
+                    </a>
+                    <div id="replaceExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="I like Java";
+
+document.write(text.replace("Java","JavaScript"));
+
+<b>Output:</b>
+
+I like JavaScript
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>14. split() Method</h3>
+                    <h4>
+                        <b>split()</b> Method string ko array me convert karta hai.
+                    </h4>
+                    <h4>
+                        <b>The split() method converts a string into an array.</b>
+                    </h4>
+                    <pre>
+string.split(separator)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#splitExample">
+                        View Examples
+                    </a>
+                    <div id="splitExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="HTML,CSS,JavaScript";
+
+document.write(text.split(","));
+
+<b>Output:</b>
+
+HTML,CSS,JavaScript
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>15. startsWith() Method</h3>
+                    <h4>
+                        <b>startsWith()</b> Method check karta hai ki string kisi specific word se start hoti
+                        hai ya nahi.
+                    </h4>
+                    <h4>
+                        <b>The startsWith() method checks whether a string starts with a specified value.</b>
+                    </h4>
+                    <pre>
+string.startsWith(value)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#startsExample">
+                        View Examples
+                    </a>
+                    <div id="startsExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="JavaScript";
+
+document.write(text.startsWith("Java"));
+
+<b>Output:</b>
+
+true
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>16. endsWith() Method</h3>
+                    <h4>
+                        <b>endsWith()</b> Method check karta hai ki string kisi specific word par end hoti hai
+                        ya nahi.
+                    </h4>
+                    <h4>
+                        <b>The endsWith() method checks whether a string ends with a specified value.</b>
+                    </h4>
+                    <pre>
+string.endsWith(value)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#endsExample">
+                        View Examples
+                    </a>
+                    <div id="endsExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="JavaScript";
+
+document.write(text.endsWith("Script"));
+
+<b>Output:</b>
+
+true
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>17. repeat() Method</h3>
+                    <h4>
+                        <b>repeat()</b> Method string ko specified number of times repeat karta hai.
+                    </h4>
+                    <h4>
+                        <b>The repeat() method repeats a string a specified number of times.</b>
+                    </h4>
+                    <pre>
+string.repeat(count)
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#repeatExample">
+                        View Examples
+                    </a>
+                    <div id="repeatExample" class="collapse">
+                        <pre>
+<b>Example</b>
+
+let text="Hi ";
+
+document.write(text.repeat(3));
+
+<b>Output:</b>
+
+Hi Hi Hi
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Summary Table</h3>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Method</th>
+                            <th>Purpose</th>
+                        </tr>
+                        <tr>
+                            <td>length</td>
+                            <td>Returns string length</td>
+                        </tr>
+                        <tr>
+                            <td>Concatenation (+)</td>
+                            <td>Joins two or more strings</td>
+                        </tr>
+                        <tr>
+                            <td>charAt()</td>
+                            <td>Returns a character</td>
+                        </tr>
+                        <tr>
+                            <td>indexOf()</td>
+                            <td>Returns index</td>
+                        </tr>
+                        <tr>
+                            <td>includes()</td>
+                            <td>Checks value</td>
+                        </tr>
+                        <tr>
+                            <td>toUpperCase()</td>
+                            <td>Uppercase</td>
+                        </tr>
+                        <tr>
+                            <td>toLowerCase()</td>
+                            <td>Lowercase</td>
+                        </tr>
+                        <tr>
+                            <td>trim()</td>
+                            <td>Removes spaces</td>
+                        </tr>
+                        <tr>
+                            <td>substring()</td>
+                            <td>Returns part of string</td>
+                        </tr>
+                        <tr>
+                            <td>slice()</td>
+                            <td>Extracts part</td>
+                        </tr>
+                        <tr>
+                            <td>replace()</td>
+                            <td>Replace text</td>
+                        </tr>
+                        <tr>
+                            <td>split()</td>
+                            <td>Converts into array</td>
+                        </tr>
+                        <tr>
+                            <td>startsWith()</td>
+                            <td>Checks beginning</td>
+                        </tr>
+                        <tr>
+                            <td>endsWith()</td>
+                            <td>Checks ending</td>
+                        </tr>
+                        <tr>
+                            <td>repeat()</td>
+                            <td>Repeats string</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Key Points</h3>
+                    <ul>
+                        <li>Strings are used to store text.</li>
+                        <li>Strings can be created using single quotes, double quotes, or backticks.</li>
+                        <li>String indexing starts from <b>0</b>.</li>
+                        <li><b>length</b> returns the total number of characters.</li>
+                        <li><b>toUpperCase()</b> converts text to uppercase.</li>
+                        <li><b>toLowerCase()</b> converts text to lowercase.</li>
+                        <li><b>trim()</b> removes extra spaces.</li>
+                        <li><b>replace()</b> replaces text.</li>
+                        <li><b>split()</b> converts a string into an array.</li>
+                        <li><b>includes()</b> returns true or false.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Practice Questions</h3>
+                    <ol>
+                        <li>What is a String?</li>
+                        <li>Why do we use Strings?</li>
+                        <li>What is the purpose of the <b>length</b> property?</li>
+                        <li>What is the difference between <b>substring()</b> and <b>slice()</b>?</li>
+                        <li>What is the use of <b>replace()</b>?</li>
+                        <li>What does <b>split()</b> do?</li>
+                        <li>What is the use of <b>indexOf()</b>?</li>
+                        <li>What is the use of <b>includes()</b>?</li>
+                        <li>What is the difference between <b>toUpperCase()</b> and <b>toLowerCase()</b>?</li>
+                        <li>Write a program using any three string methods.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    <a href="index.html#topics" class="home-btn">
+        <span class="glyphicon glyphicon-home"></span>
+    </a>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

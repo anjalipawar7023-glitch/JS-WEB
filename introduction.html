@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700;
+            margin-bottom: 30px
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+
+        .home-btn {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 55px;
+            height: 55px;
+            background: #f7690a;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 24px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+            z-index: 9999;
+            transition: all .3s ease;
+        }
+
+        .home-btn:hover {
+            background: #e65c00;
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-5px) scale(1.08);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, .35);
+        }
+
+        .home-btn:focus {
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h1>INTRODUCTION TO JAVASCRIPT</h1>
+                </div>
+                <div class="col-lg-8">
+                    <h4>
+                        JavaScript ek programming language hai jo website ko smart aur interactive banati hai. Agar kisi
+                        website par button click karne se kuch hota hai, form submit hota hai, image change hoti hai ya
+                        menu open aur close hota hai, to ye sab JavaScript ki wajah se hota hai. HTML website ka
+                        structure banata hai, CSS usko attractive banata hai aur JavaScript usme functionality add karti
+                        hai.
+                    </h4>
+                    <h4>
+                        <b> JavaScript is a programming language that makes websites interactive and dynamic. It works
+                            with
+                            HTML and CSS to create responsive and user-friendly web pages.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="introduction.png">
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>What is JavaScript?</h3>
+                    <h4>
+                        JavaScript ek scripting language hai jo web pages me actions aur interactivity add karti hai.
+                        Iski help se website user ke actions ka response deti hai, jaise button click, mouse movement
+                        aur keyboard input.
+                    </h4>
+                    <h4>
+                        <b>JavaScript is a scripting language used to make web pages interactive. It works with HTML and
+                            CSS to create dynamic websites.</b>
+                    </h4>
+
+                    <div class="col-lg-12">
+                        <h3>Why Learn JavaScript?</h3>
+                        <h4>
+                            Aaj lagbhag har modern website JavaScript use karti hai. Agar aap Front-End Developer, Full
+                            Stack Developer ya Web Developer banna chahte hain, to JavaScript seekhna bahut important
+                            hai.
+                        </h4>
+                        <h4>
+                            <b>JavaScript is one of the most popular programming languages. It is required for Front-End
+                                and Full-Stack Web Development.</b>
+                        </h4>
+                        <ul>
+                            <li>Easy to learn.</li>
+                            <li>Makes websites interactive.</li>
+                            <li>Works in all browsers.</li>
+                            <li>Used in web development.</li>
+                            <li>High demand in IT industry.</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-12">
+                        <h3>Real-Life Examples</h3>
+                        <h4>
+                            Hum roz JavaScript wali websites use karte hain. Jab bhi kisi website par button click karte
+                            hain ya login karte hain, waha JavaScript ka use hota hai.
+                        </h4>
+                        <h4>
+                            <b>JavaScript is used in many daily websites and web applications.</b>
+                        </h4>
+                        <ul>
+                            <li>Button Click</li>
+                            <li>Form Validation</li>
+                            <li>Image Slider</li>
+                            <li>Popup Message</li>
+                            <li>Dropdown Menu</li>
+                            <li>Online Calculator</li>
+                            <li>Shopping Cart</li>
+                            <li>Search Suggestions</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-12">
+                        <h3>Features of JavaScript</h3>
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>Feature</th>
+                                <th>Description</th>
+                            </tr>
+                            <tr>
+                                <td>Easy</td>
+                                <td>Simple syntax for beginners.</td>
+                            </tr>
+                            <tr>
+                                <td>Fast</td>
+                                <td>Runs directly in the browser.</td>
+                            </tr>
+                            <tr>
+                                <td>Lightweight</td>
+                                <td>Does not require much memory.</td>
+                            </tr>
+                            <tr>
+                                <td>Interactive</td>
+                                <td>Adds dynamic behavior to web pages.</td>
+                            </tr>
+                            <tr>
+                                <td>Cross Platform</td>
+                                <td>Works on different operating systems.</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="col-lg-12">
+                        <h3>Advantages of JavaScript</h3>
+                        <h4>
+                            JavaScript browser ke andar hi run hoti hai, isliye alag se install karne ki zarurat nahi
+                            hoti. Isse websites fast aur interactive banti hain.
+                        </h4>
+                        <h4>
+                            <b>JavaScript has many advantages for web development.</b>
+                        </h4>
+                        <ul>
+                            <li><b>Creates interactive websites.</b></li>
+                            <li><b>Runs in the browser.</b></li>
+                            <li><b>Easy to learn.</b></li>
+                            <li><b>Fast execution.</b></li>
+                            <li><b>Large community support.</b></li>
+                            <li><b>Works with HTML and CSS.</b></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-12">
+                        <h3>How JavaScript Works?</h3>
+                        <h4>
+                            Website banane ke liye teen technologies milkar kaam karti hain. HTML structure banata hai,
+                            CSS design karti hai aur JavaScript website ko interactive banati hai.
+                        </h4>
+                        <h4>
+                            <b> HTML creates the structure, CSS adds styling and JavaScript adds functionality.</b>
+                        </h4>
+                        <ul>
+                            <li><b>HTML → Structure</b></li>
+                            <li><b>CSS → Design</b></li>
+                            <li><b>JavaScript → Functionality</b></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-12">
+                        <h3>Ways to Add JavaScript</h3>
+                        <h4>1. Internal JavaScript</h4>
+                        <pre>
+&lt;script&gt;
+alert("Hello");
+&lt;/script&gt;
+</pre>
+
+                        <h4>2. External JavaScript</h4>
+                        <pre>
+&lt;script src="script.js"&gt;&lt;/script&gt;
+</pre>
+
+                        <h4>3. Inline JavaScript</h4>
+                        <pre>
+&lt;button onclick="alert('Hello')"&gt;
+Click Me
+&lt;/button&gt;
+</pre>
+
+                    </div>
+                    <div class="col-lg-12">
+                        <h3>First JavaScript Program</h3>
+                        <pre>
+&lt;script&gt;
+document.write("Hello World");
+&lt;/script&gt;
+</pre>
+                    </div>
+
+                    <div class="col-lg-12">
+                        <h3>Output</h3>
+                        <pre>
+Hello World
+</pre>
+                    </div>
+
+                    <div class="col-lg-12">
+                        <h3>Key Points</h3>
+                        <h4>
+                            Revision ke liye in important points ko yaad rakhiye.
+                        </h4>
+                        <h4>
+                            <b>Remember these important points about JavaScript.</b>
+                        </h4>
+                        <ul>
+                            <li>JavaScript is a programming language.</li>
+                            <li>It makes websites interactive.</li>
+                            <li>It works with HTML and CSS.</li>
+                            <li>It runs inside the browser.</li>
+                            <li>It is beginner-friendly.</li>
+                            <li>It is widely used in web development.</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-12">
+                        <h3>Practice Questions</h3>
+                        <h4>
+                            Neeche diye gaye questions practice ke liye hain.
+                        </h4>
+                        <h4>
+                            Answer the following questions.
+                        </h4>
+                        <ol>
+                            <li>What is JavaScript?</li>
+                            <li>Why is JavaScript used?</li>
+                            <li>Write any four features of JavaScript.</li>
+                            <li>Write any four advantages of JavaScript.</li>
+                            <li>Explain the working of JavaScript.</li>
+                            <li>Name the three ways to add JavaScript.</li>
+                            <li>Write the first JavaScript program.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="index.html#topics" class="home-btn">
+            <span class="glyphicon glyphicon-home"></span>
+        </a>
+
+        <!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- Latest compiled JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

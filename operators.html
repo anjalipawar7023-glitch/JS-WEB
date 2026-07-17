@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700;
+            margin-bottom: 30px
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        li {
+            line-height: 2
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        .example-btn {
+            text-align: center;
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>OPERATORS IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Operators special symbols hote hain jo values ya variables par alag-alag operations perform
+                        karte hain. Inki help se hum calculations kar sakte hain, values compare kar sakte hain,
+                        conditions check kar sakte hain aur variables me values assign kar sakte hain. JavaScript me
+                        alag-alag types ke operators hote hain jo programming ko easy aur efficient banate hain.
+                    </h4>
+                    <h4>
+                        <b>Operators are special symbols that perform different operations on values and variables. They
+                            are used for calculations, comparisons, assigning values, and checking conditions.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="operators.png">
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>What is an Operator?</h3>
+                    <h4>
+                        Operator ek special symbol hota hai jo ek ya ek se adhik values par operation perform karta hai.
+                    </h4>
+                    <h4>
+                        <b>An operator is a special symbol that performs an operation on one or more values.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Types of Operators</h3>
+                    <h4>
+                        JavaScript me operators ko unke kaam ke hisaab se alag-alag categories me divide kiya gaya hai.
+                    </h4>
+                    <h4>
+                        <b>JavaScript provides different types of operators for different purposes.</b>
+                    </h4>
+                    <ul>
+                        <li>Arithmetic Operators</li>
+                        <li>Assignment Operators</li>
+                        <li>Comparison Operators</li>
+                        <li>Logical Operators</li>
+                        <li>Increment & Decrement Operators</li>
+                        <li>Ternary Operator</li>
+                        <li>Bitwise Operators</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>1. Arithmetic Operators</h3>
+                    <h4>
+                        Arithmetic Operators ka use mathematical calculations karne ke liye kiya jata hai.
+                    </h4>
+                    <h4>
+                        <b>Arithmetic operators are used to perform mathematical calculations.</b>
+                    </h4>
+                    <pre>
++ Addition
+- Subtraction
+* Multiplication
+/ Division
+% Modulus
+</pre>
+                    <a class="example-btn  btn btn-warning" data-toggle="collapse" href="#arithmeticExample"> <span
+                            class="glyphicon glyphicon-eye-open"></span>
+                        View Examples
+                    </a>
+
+                    <div id="arithmeticExample" class="collapse">
+
+                        <pre>
+<b>Addition (+)</b>  
+
+let a = 10;
+let b = 5;
+document.write(a + b);
+
+<b>Output:</b>
+15
+</pre>
+                        <pre>
+<b>Subtraction (-)</b>
+
+let a = 10;
+let b = 5;
+document.write(a - b);
+
+<b>Output:</b>
+5
+</pre>
+                        <pre>
+<b>Multiplication (*)</b>
+
+let a = 10;
+let b = 5;
+document.write(a * b);
+
+<b>Output:</b>
+50
+</pre>
+                        <pre>
+<b>Division (/)</b>
+
+let a = 10;
+let b = 5;
+document.write(a / b);
+
+<b>Output:</b>
+2
+</pre>
+                        <pre>
+<b>Modulus (%)</b>
+
+let a = 10;
+let b = 3;
+document.write(a % b);
+
+<b>Output:</b>
+1
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>2. Assignment Operators</h3>
+                    <h4>
+                        Assignment Operators ka use variables me value assign ya update karne ke liye kiya jata hai. Ye
+                        operators code ko chhota aur easy bana dete hain, kyunki hume baar-baar poora expression likhne
+                        ki zarurat nahi padti.
+                    </h4>
+                    <h4>
+                        <b>Assignment operators are used to assign or update values in variables. They make the code
+                            shorter and easier to read.</b>
+                    </h4>
+
+
+
+                    <pre>
+=   Assignment 
++=  Add and Assign 
+-=  Subtract and Assign
+*=  Multiply and Assign
+/=  Divide and Assign 
+%=  Modulus and Assign 
+</pre>
+                    <a class="example-btn  btn btn-warning" data-toggle="collapse" href="#assignmentexample"> <span
+                            class="glyphicon glyphicon-eye-open"></span>
+                        View Examples
+                    </a>
+                    <div id="assignmentexample" class="collapse">
+                        <pre>
+<b>Assignment (=)</b>
+
+let x = 10;
+document.write(x);
+
+<b>Output:</b>
+10
+</pre>
+                        <pre>
+<b>Add and Assign (+=)</b>
+
+let x = 10;
+x += 5;
+document.write(x);
+
+<b>Output:</b>
+15
+</pre>
+                        <pre>
+<b>Subtract and Assign (-=)</b>
+
+let x = 10;
+x -= 5;
+document.write(x);
+
+<b>Output:</b>
+5
+</pre>
+                        <pre>
+<b>Multiply and Assign (*=)</b>
+
+let x = 10;
+x *= 5;
+document.write(x);
+
+<b>Output:</b>
+50
+</pre>
+                        <pre>
+<b>Divide and Assign (/=)</b>
+
+let x = 10;
+x /= 2;
+document.write(x);
+
+<b>Output:</b>
+5
+</pre>
+                        <pre>
+<b>Modulus and Assign (%=)</b>
+
+let x = 10;
+x %= 3;
+document.write(x);
+
+<b>Output:</b>
+1
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>3. Comparison Operators</h3>
+                    <h4>
+                        Comparison Operators do values ko compare karte hain aur result me true ya false return karte
+                        hain.
+                    </h4>
+                    <h4>
+                        <b>Comparison operators compare two values and return either true or false.</b>
+                    </h4>
+                    <pre>
+==   Equal To
+===  Strict Equal To
+!=   Not Equal To
+>    Greater Than
+<    Less Than
+>=   Greater Than or Equal To
+<=   Less Than or Equal To
+</pre>
+                    <a class="example-btn  btn btn-warning" data-toggle="collapse" href="#comparisonexample"> <span
+                            class="glyphicon glyphicon-eye-open"></span>
+                        View Examples
+                    </a>
+
+                    <div id="comparisonexample" class="collapse">
+                        <pre>
+<b>Equal To (==)</b>
+
+let a = 10;
+let b = "10";
+document.write(a == b);
+
+<b>Output:</b>
+true
+</pre>
+                        <pre>
+<b>Strict Equal To (===)</b>
+
+let a = 10;
+let b = "10";
+document.write(a === b);
+
+<b>Output:</b>
+false
+</pre>
+                        <pre>
+<b>Not Equal To (!=)</b>
+
+let a = 10;
+let b = 20;
+document.write(a != b);
+
+<b>Output:</b>
+true
+</pre>
+                        <pre>
+<b>Greater Than (>)</b>
+
+let a = 10;
+let b = 5;
+document.write(a > b);
+
+<b>Output:</b>
+true
+</pre>
+                        <pre>
+<b>Less Than (<)</b>
+
+let a = 10;
+let b = 5;
+document.write(a < b);
+
+<b>Output:</b>
+false
+</pre>
+                        <pre>
+<b>Greater Than or Equal To (>=)</b>
+
+let a = 10;
+let b = 10;
+document.write(a >= b);
+
+<b>Output:</b>
+true
+</pre>
+                        <pre>
+<b>Less Than or Equal To (<=)</b>
+
+let a = 10;
+let b = 5;
+document.write(a <= b);
+
+<b>Output:</b>
+false
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>4. Logical Operators</h3>
+                    <h4>
+                        Logical Operators ek ya ek se zyada conditions ko combine karne ke liye use kiye jate hain.
+                    </h4>
+                    <h4>
+                        <b>Logical operators are used to combine one or more conditions.</b>
+                    </h4>
+                    <pre>
+&&  Logical AND
+||  Logical OR
+!   Logical NOT
+</pre>
+                    <a class="example-btn  btn btn-warning" data-toggle="collapse" href="#logicalexample"> <span
+                            class="glyphicon glyphicon-eye-open"></span>
+                        View Examples
+                    </a>
+                    <div id="logicalexample" class="collapse">
+                        <pre>
+<b>Logical AND (&&)</b>
+
+let age = 20;
+document.write(age >= 18 && age <= 30);
+
+<b>Output:</b>
+true
+</pre>
+                        <pre>
+<b>Logical OR (||)</b>
+
+let age = 40;
+document.write(age < 18 || age > 35);
+
+<b>Output:</b>
+true
+</pre>
+                        <pre>
+<b>Logical NOT (!)</b>
+
+let isStudent = true;
+document.write(!isStudent);
+
+<b>Output:</b>
+false
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>5. Increment & Decrement Operators</h3>
+                    <h4>
+                        Increment Operator value ko 1 se badhata hai aur Decrement Operator value ko 1 se kam
+                        karta hai.
+                    </h4>
+                    <h4>
+                        <b>Increment increases a value by one, while decrement decreases a value by one.</b>
+                    </h4>
+                    <pre>
+++  Increment
+--  Decrement
+</pre>
+                    <a class="example-btn  btn btn-warning" data-toggle="collapse" href="#incrementdecrementexample">
+                        <span class="glyphicon glyphicon-eye-open"></span>
+                        View Examples
+                    </a>
+                    <div id="incrementdecrementexample" class="collapse">
+                        <pre>
+<b>Increment (++)</b>
+
+let x = 5;
+x++;
+document.write(x);
+
+<b>Output:</b>
+6
+</pre>
+                        <pre>
+<b>Decrement (--)</b>
+
+let x = 5;
+x--;
+document.write(x);
+
+<b>Output:</b>
+4
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>6. Ternary Operator</h3>
+
+                    <h4>
+                        Ternary Operator if...else statement ka short form hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>The ternary operator is the short form of the if...else statement.</b>
+                    </h4>
+
+                    <pre>
+condition ? expression1 : expression2
+</pre>
+                    <a class="example-btn  btn btn-warning" data-toggle="collapse" href="#ternaryexample">
+                        <span class="glyphicon glyphicon-eye-open"></span>
+                        View Examples
+                    </a>
+                    <div id="ternaryexample" class="collapse">
+                        <pre>
+<b>Ternary Operator (?:)</b>
+
+let age = 20;
+let result = age >= 18 ? "Adult" : "Minor";
+document.write(result);
+
+<b>Output:</b>
+Adult
+</pre>
+                    </div>
+                    <div class="col-lg-12">
+
+                        <h3>7. Bitwise Operators</h3>
+
+                        <h4>
+                            Bitwise Operators binary (0 aur 1) values par operation perform karte hain. Ye numbers ke
+                            bits ko compare karke result dete hain.
+                        </h4>
+
+                        <h4>
+                            <b>Bitwise operators perform operations on the binary representation of numbers.</b>
+                        </h4>
+
+                        <pre>
+&   Bitwise AND
+|   Bitwise OR
+^   Bitwise XOR
+~   Bitwise NOT
+<<  Left Shift
+>>  Right Shift
+</pre>
+
+                        <a class="example-btn btn btn-warning" data-toggle="collapse" href="#bitwiseExample">
+                            View Examples
+                        </a>
+
+                        <div id="bitwiseExample" class="collapse">
+
+                            <pre>
+<b>Example 1 : Bitwise AND (&)</b>
+
+let a = 5;
+let b = 3;
+
+document.write(a & b);
+
+<b>Output:</b>
+
+1
+</pre>
+
+                            <pre>
+<b>Example 2 : Bitwise OR (|)</b>
+
+let a = 5;
+let b = 3;
+
+document.write(a | b);
+
+<b>Output:</b>
+
+7
+</pre>
+
+                            <pre>
+<b>Example 3 : Bitwise XOR (^)</b>
+
+let a = 5;
+let b = 3;
+
+document.write(a ^ b);
+
+<b>Output:</b>
+
+6
+</pre>
+
+                            <pre>
+<b>Example 4 : Bitwise NOT (~)</b>
+
+let a = 5;
+
+document.write(~a);
+
+<b>Output:</b>
+
+-6
+</pre>
+
+                            <pre>
+<b>Example 5 : Left Shift (<<)</b>
+
+let a = 5;
+
+document.write(a << 1);
+
+<b>Output:</b>
+
+10
+</pre>
+
+                            <pre>
+<b>Example 6 : Right Shift (>>)</b>
+
+let a = 10;
+
+document.write(a >> 1);
+
+<b>Output:</b>
+
+5
+</pre>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Summary Table</h3>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Operator</th>
+                            <th>Purpose</th>
+                        </tr>
+                        <tr>
+                            <td>Arithmetic</td>
+                            <td>Math Operations</td>
+                        </tr>
+                        <tr>
+                            <td>Assignment</td>
+                            <td>Assign Values</td>
+                        </tr>
+                        <tr>
+                            <td>Comparison</td>
+                            <td>Compare Values</td>
+                        </tr>
+                        <tr>
+                            <td>Logical</td>
+                            <td>Combine Conditions</td>
+                        </tr>
+                        <tr>
+                            <td>Increment/Decrement</td>
+                            <td>Increase or Decrease Value</td>
+                        </tr>
+                        <tr>
+                            <td>Ternary</td>
+                            <td>Short if...else</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Key Points</h3>
+                    <ul>
+                        <li>Operators perform different tasks.</li>
+                        <li>Arithmetic operators do calculations.</li>
+                        <li>Comparison operators return true or false.</li>
+                        <li>Logical operators combine conditions.</li>
+                        <li>Ternary operator is a short form of if...else.</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Practice Questions</h3>
+                    <ol>
+                        <li>What is an operator?</li>
+                        <li>Name the types of operators.</li>
+                        <li>Difference between == and ===?</li>
+                        <li>What is the use of && operator?</li>
+                        <li>Write a program using the ternary operator.</li>
+                    </ol>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

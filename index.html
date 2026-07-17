@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+</head>
+
+<body>
+    <!------ header starts --------->
+
+    <header>
+        <nav class="navbar navbar-default navbar-fixed-top" id="headersection">
+            <div class="container">
+
+                <!-- Logo + Toggle -->
+                <div class="navbar-header">
+
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                        data-target="#mainNavbar">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+
+                    <a href="#" class="navbar-brand">
+                        <img src="codingexpertlogo-removebg-preview.png" alt="">
+                    </a>
+
+                </div>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <ul class="nav navbar-nav navbar-right ">
+                        <li class="active"><a href="#">Home</a></li>
+
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Topics <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li><a href="./introduction.html">Introduction</a></li>
+                                <li><a href="./variables.html">Variables</a></li>
+                                <li><a href="./datatypes.html">Data Types</a></li>
+                                <li><a href="./operators.html">Operators</a></li>
+                                <li><a href="./conditional-statements.html">conditional-statements</a></li>
+                                <li><a href="./loops.html">Loops</a></li>
+                                <li><a href="./functions.html">Functions</a></li>
+                                <li><a href="./arrays.html">Arrays</a></li>
+                                <li><a href="./objects.html">Objects</a></li>
+                                <li><a href="./dom.html">DOM</a></li>
+                                <li><a href="./events.html">Events</a></li>
+                                <li><a href="./bom.html">BOM</a></li>
+                                <li><a href="./es6.html">ES6+</a></li>
+                                <li><a href="./oop.html">OOP</a></li>
+                                <li><a href="./async-javascript.html">Async JS</a></li>
+                                <li><a href="./error-handling.html">Error Handling</a></li>
+                            </ul>
+                        </li>
+
+                        <li><a href="#">Projects</a></li>
+                        <li><a href="#aboutsection">About</a></li>
+                        <li><a href="#roadmap">Roadmap</a></li>
+                        <li><a href="#interviewsection">Interview Q</a></li>
+                        <li><a href="#FAQ">FAQ</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+
+        <!-- Banner -->
+        <div class="container banner">
+            <div class="row">
+                <div class="col-lg-6 text ">
+                    <h1><b>Learn <span>Java Script</span> <br>the Easy Way</b></h1>
+                    <p><b>JavaScript is a programming language that makes web pages interactive and
+                            dynamic.</b> <br>It is used to perform actions on a website, such as clicking
+                        buttons,
+                        showing messages, validating forms, and changing content.
+                    </p>
+                    <a href="#roadmap">
+                        <button class="btn btn1">
+                            <i class="fa-solid fa-book-open"></i> Start Learning
+                        </button>
+                    </a>
+                    <!-- <a href="#section3"> <button class="btn  btn2">
+                            <i class="fa-solid fa-list"></i> Browse Notes</button>
+                    </a> -->
+
+                    <h6><i class="fa-solid fa-circle-check icon1"></i>Makes websites interactive.
+                        <i class="fa-solid fa-circle-check icon2"></i>Runs directly in the browser.
+                        <i class="fa-solid fa-circle-check icon3"></i>Easy to learn and use.
+                    </h6>
+
+                </div>
+                <div class="col-lg-6">
+                    <img src="ChatGPT Image Jun 22, 2026, 04_23_20 PM.png" alt="">
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+
+
+
+
+
+    <!--------- section1 starts --------->
+    <div class="container section1 ">
+        <div class="row">
+            <div class="col-lg-12">
+                <button class="btn  ">Why Learn JavaScript?</button>
+                <H1><span>JavaScript </span>Makes Websites Interactive</H1>
+                <p>JavaScript is a programming language that makes websites interactive and dynamic. It helps
+                    websites respond to user actions like button clicks, form submissions, and animations.</p>
+            </div>
+            <div class="col-lg-3">
+                <div class=" box box1">
+                    <i class="fa-solid fa-globe bg-info icon1"></i>
+                    <br> <br>
+                    <b>Easy to Learn</b><br>JavaScript has simple syntax and is beginner-friendly. It is one of the
+                    best programming languages for starting web development.
+                </div>
+            </div>
+
+
+            <div class="col-lg-3">
+                <div class=" box box2">
+                    <i class="fa-solid fa-briefcase bg-success icon2"></i> <br> <br> <b>Used by
+                        Developers</b>
+                    <br>JavaScript is used by millions of developers around the world to create modern and
+                    interactive websites.
+                </div>
+
+            </div>
+            <div class="col-lg-3">
+                <div class="box box3">
+                    <i class="fa-solid fa-star icon3"></i> <br><br><b>Adds Interactivity</b>
+                    <br>With
+                    JavaScript, you can create buttons, forms, sliders, popups, and many other interactive features
+                    on a website.
+                </div>
+
+            </div>
+            <div class="col-lg-3 ">
+                <div class="box box4">
+                    <i class="fa-solid fa-layer-group icon4"></i> <br><br><b>Build Amazing
+                        Projects</b>
+                    <br>JavaScript can be used to build websites, web applications, games, and many other exciting
+                    projects.
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-- --------section2 starts ---------->
+    <div class="container section2" id="roadmap">
+        <div class="row">
+            <div class="col-lg-12">
+                <button class="btn "> Learing Roadmap</button>
+                <h1><b>Your path from zero to JavaScript developer</b></h1> <br>
+                <p>Follow this clear roadmap. Each step builds on the last, so you always feel confident —
+                    never lost.</p>
+            </div>
+            <div class=" left roadmap col-lg-6 ">
+                <div class="step">
+                    <div class="circle">1</div>
+                    <div class="content">
+                        <h4>JavaScript Basics</h4>
+                        <p>Understand what JavaScript is and how to write your first line of code.</p>
+
+                        <a href="./introduction.html"><button class="btn "><span>Introduction</span></button></a>
+                        <a href="./variables.html"><button class="btn "><span>Variables</span></button></a>
+                        <a href="./datatypes.html"><button class="btn "><span>Data Types</span></button></a>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="circle">2</div>
+                    <div class="content">
+                        <h4>Logic & Control</h4>
+                        <p>Learn how to make decisions and repeat actions automatically.</p>
+
+                        <a href="./operators.html"><button class="btn "><span>Operators</span></button></a>
+                        <a href="./conditional-statements.html"><button class="btn "><span>If/Else</span></button></a>
+                        <a href="./loops.html"> <button class="btn "><span>Loops</span></button></a>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="circle">3</div>
+                    <div class="content">
+                        <h4>Functions & Data</h4>
+                        <p>Organize your code into reusable blocks.</p>
+                        <a href="./arrays.html"><button class="btn "><span>Arrays</span></button></a>
+                        <a href="./strings.html"><button class="btn "><span>strings</span></button></a>
+                        <a href="./objects.html"> <button class="btn "><span>Objects</span></button></a>
+                        <a href="./functions.html"><button class="btn "><span>Functions</span></button></a>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="circle">4</div>
+                    <div class="content">
+                        <h4>Web Inter</h4>
+                        <p>Make web pages come alive by reacting to what users do.</p>
+
+                        <a href="./dom.html"><button class="btn "><span>DOM</span></button></a>
+                        <a href="./events.html"><button class="btn "><span>Events</span></button></a>
+                        <a href="./bom.html"><button class="btn "><span>Bom</span></button></a>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="circle">5</div>
+                    <div class="content">
+                        <h4>Modern JavaScript</h4>
+                        <p>Learn ES6+ features, async programming, and object-oriented patterns..</p>
+
+                        <a href="./es6.html"><button class="btn "><span>ES6+</span></button></a>
+                        <a href="./oop.html"><button class="btn "><span>OOP</span></button></a>
+                        <a href="./async-javascript.html"><button class="btn "><span>Async
+                                    JS</span></button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 right ">
+                <img src="ChatGPT Image Jun 23, 2026, 08_39_17 PM.png" alt="">
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+    <!---------- section3 starts ---------->
+    <div class="section3">
+        <div class="container " id="interviewsection">
+
+            <!-- INTERVIEW HEADING -->
+            <div class="row col-lg-12">
+                <h1><b><span>JavaScript</span> Interview Questions</b></h1>
+                <p>
+                    Practice JavaScript interview questions from beginner to advanced level.
+                    Learn concepts, coding problems, and output-based questions in one place.
+                </p>
+
+                <!-- INTERVIEW CARDS -->
+                <div class="row interview-cards ">
+                    <!-- CARD 1 -->
+                    <div class="col-lg-3 col-md-6 ">
+                        <div class="interview-card ">
+                            <div class="icon">📖</div>
+                            <h4><b>Theory Questions</b></h4>
+                            <p>100+ JavaScript interview questions with simple answers.</p>
+                            <a href="#">Explore →</a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="col-lg-3 col-md-6 ">
+                        <div class="interview-card ">
+                            <div class="icon">💻</div>
+                            <h4><b>Coding Questions</b></h4>
+                            <p>Practice important coding problems asked in interviews.</p>
+                            <a href="#">Practice →</a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="col-lg-3 col-md-6 ">
+                        <div class="interview-card ">
+                            <div class="icon">🖥️</div>
+                            <h4><b>Output Questions</b></h4>
+                            <p>Predict JavaScript output with explanations.</p>
+                            <a href="#">Solve →</a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="col-lg-3 col-md-6 ">
+                        <div class="interview-card ">
+                            <div class="icon">🎯</div>
+                            <h4><b>Interview Tips</b></h4>
+                            <p>Technical + HR interview preparation tips.</p>
+                            <a href="#">Read →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!--------------section 4   --------------->
+    <div class="section4" id="aboutsection">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12"><span class="section-tag">About JavaScript</span>
+                    <h2>Learn JavaScript From <span>Beginner to Advanced</span></h2>
+                </div>
+                <div class="left col-lg-6 col-md-6 col-sm-12 ">
+                    <img src="about.png" alt="About JavaScript" class="img-responsive">
+                </div>
+                <div class="about-content col-lg-6 col-md-6 col-sm-12">
+                    <p>JavaScript is a powerful and widely used programming language that makes websites
+                        interactive, dynamic, and user-friendly. It works together with HTML and CSS to create
+                        modern web pages that respond to user actions such as button clicks, form submissions,
+                        animations, and real-time updates. JavaScript enables developers to build features like
+                        image sliders, interactive menus, pop-up messages, and dynamic content without reloading the
+                        page. It is supported by all major web browsers and is an essential technology for web
+                        development. In addition to frontend development, JavaScript can also be used for backend
+                        development with technologies like Node.js, allowing developers to build complete web
+                        applications using a single language. Popular frameworks such as React, Next.js, Angular,
+                        and Vue.js are based on JavaScript. Learning JavaScript helps beginners develop practical
+                        coding skills and prepares them to create modern websites, web applications, and successful
+                        careers in the software industry.
+
+                    </p>
+
+
+                    <a href="./introduction.html" class="btn about-btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!------------ FAQ ----------->
+    <div class="faq-section" id="FAQ">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="faq-title"><span>Frequently </span>Asked Questions </h2>
+                    <p class="faq-subtitle">
+                        Find answers to the most common questions about learning C++.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-10 col-lg-offset-1">
+
+                    <div class="panel-group" id="faqAccordion">
+
+                        <!-- 1 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq1">
+                                        What is JavaScript?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq1" class="panel-collapse collapse in">
+                                <div class="panel-body">
+                                    JavaScript is a programming language used to make websites interactive and
+                                    dynamic. It allows developers to create features like image sliders, pop-up
+                                    messages, form validation, animations, and interactive menus. It works with HTML
+                                    and CSS to build modern websites.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq2">
+                                        Is JavaScript the same as Java?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq2" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    No. JavaScript and Java are different programming languages. JavaScript is
+                                    mainly used for web development, while Java is used for developing desktop,
+                                    mobile, and enterprise applications.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq3">
+                                        Where is JavaScript used?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq3" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    JavaScript is used in:
+
+                                    Website development
+                                    Web applications
+                                    Mobile app development
+                                    Game development
+                                    Server-side programming (Node.js)
+                                    Interactive user interfaces
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq4">
+                                        What are the advantages of JavaScript?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq4" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    Some advantages of JavaScript are:
+
+                                    Easy to learn
+                                    Fast execution in browsers
+                                    Makes websites interactive
+                                    Supported by all modern browsers
+                                    Can be used for both frontend and backend development
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq5">
+                                        What is the difference between var, let, and const?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq5" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    var: Function-scoped and can be redeclared.
+                                    let: Block-scoped and can be reassigned but not redeclared in the same scope.
+                                    const: Block-scoped and cannot be reassigned after declaration.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq6">
+                                        What is a variable in JavaScript?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq6" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    A variable is a container used to store data. Variables can hold numbers, text,
+                                    arrays, objects, and more.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq7">
+                                        What are JavaScript data types?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq7" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    JavaScript supports different data types such as:
+
+                                    String
+                                    Number
+                                    Boolean
+                                    Undefined
+                                    Null
+                                    Object
+                                    Array
+                                    BigInt
+                                    Symbol
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq8">
+                                        What is a function in JavaScript?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq8" class="panel-collapse collapse">
+                                <div class="panel-body">A function is a reusable block of code that performs a
+                                    specific task. It helps reduce code repetition and makes programs easier to
+                                    maintain.A function is a reusable block of code that performs a specific task.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 9 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq9">
+                                        What is the DOM in JavaScript?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq9" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    DOM (Document Object Model) is a programming interface that represents an HTML
+                                    document as objects. JavaScript uses the DOM to access and modify HTML elements,
+                                    change styles, and respond to user actions.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 10 -->
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                <h4 class="panel-title">
+                                    <a data-toggle="collapse" data-parent="#faqAccordion" href="#faq10">
+                                        Why is JavaScript important in web development?
+                                    </a>
+                                </h4>
+                            </div>
+
+                            <div id="faq10" class="panel-collapse collapse">
+                                <div class="panel-body">
+                                    JavaScript is important because it adds interactivity and functionality to
+                                    websites. Without JavaScript, web pages would only display static content. It
+                                    enables features such as animations, real-time updates, form validation,
+                                    interactive maps, and dynamic content, making websites more engaging and
+                                    user-friendly.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!----------Footer ------->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <h3>JavaScript Notes</h3>
+                    <p>
+                        Learn JavaScript from beginner to advanced with easy notes,
+                        examples, interview questions, quizzes, and practical projects.
+                    </p>
+
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-2 col-sm-6">
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="#">Projects</a></li>
+                        <li><a href="#roadmap">Notes</a></li>
+                        <li><a href="#">Examples</a></li>
+                        <li><a href="#interviewsection">Interview</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Topics -->
+                <div class="col-lg-3 col-md-3 col-sm-6">
+
+                    <h3>Popular Topics</h3>
+
+                    <ul>
+                        <li><a href="./variables.html">Variables</a></li>
+                        <li><a href="./functions.html">Functions</a></li>
+                        <li><a href="./arrays.html">Arrays</a></li>
+                        <li><a href="./objects.html">Objects</a></li>
+                        <li><a href="./dom.html">DOM</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Contact -->
+
+                <div class="col-lg-3 col-md-3 col-sm-6">
+
+                    <h3>Connect</h3>
+
+                    <p>Email : info@example.com</p>
+                    <p>Phone : +91 9876543210</p>
+                </div>
+            </div>
+            <hr>
+            <div class="copyright text-center">
+                © 2026 JavaScript Notes. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

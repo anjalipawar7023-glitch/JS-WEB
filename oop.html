@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOP in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>OBJECT ORIENTED PROGRAMMING (OOP)</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Object-Oriented Programming (OOP) ek programming concept hai jisme code ko classes aur objects
+                        ki help se organize kiya jata hai. OOP ki wajah se code reusable, structured aur easy to
+                        maintain ho jata hai. JavaScript me Classes, Objects, Constructors, Encapsulation, Inheritance
+                        aur Polymorphism jaise important OOP concepts available hain.
+                    </h4>
+
+                    <h4>
+                        <b>Object-Oriented Programming (OOP) is a programming approach that uses classes and objects to
+                            organize code. It makes programs reusable, organized, and easier to maintain.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="oops.png">
+                </div>
+
+                <div class="col-lg-12">
+                    <div class="col-lg-12">
+
+                        <h3>What is OOP?</h3>
+
+                        <h4>
+                            OOP ek programming approach hai jisme real-world objects ko classes aur objects ki help se
+                            represent kiya jata hai.
+                        </h4>
+
+                        <h4>
+                            <b>OOP is a programming approach that represents real-world entities using classes and
+                                objects.</b>
+                        </h4>
+
+                    </div>
+                    <div class="col-lg-12">
+
+                        <h3>Why do We Use OOP?</h3>
+
+                        <h4>
+                            OOP ka use code ko reusable, organized aur easy to maintain banane ke liye kiya jata hai.
+                        </h4>
+
+                        <h4>
+                            <b>OOP is used to write reusable, organized, and maintainable programs.</b>
+                        </h4>
+
+                        <ul>
+
+                            <li>Reusable Code</li>
+
+                            <li>Easy Maintenance</li>
+
+                            <li>Better Code Organization</li>
+
+                            <li>Real-world Modeling</li>
+
+                            <li>Less Code Repetition</li>
+
+                        </ul>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>1. Class</h3>
+
+                    <h4>
+                        Class ek blueprint ya template hoti hai jiska use objects banane ke liye kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>A class is a blueprint or template used to create objects.</b>
+                    </h4>
+
+                    <pre>
+class ClassName{
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#classExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="classExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+class Student{
+
+constructor(name){
+
+this.name=name;
+
+}
+
+}
+
+<b>Output:</b>
+
+Class Created Successfully
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>2. Object</h3>
+
+                    <h4>
+                        Object class ka instance hota hai. Object class ki properties aur methods ko use karta hai.
+                    </h4>
+
+                    <h4>
+                        <b>An object is an instance of a class.</b>
+                    </h4>
+
+                    <pre>
+let objectName = new ClassName();
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#objectExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="objectExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+class Student{
+
+constructor(name){
+
+this.name=name;
+
+}
+
+}
+
+let s1=new Student("Anjali");
+
+document.write(s1.name);
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>3. Constructor</h3>
+
+                    <h4>
+                        Constructor class ka special method hota hai jo object create hote hi automatically execute ho
+                        jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>A constructor is a special method that runs automatically when an object is created.</b>
+                    </h4>
+
+                    <pre>
+constructor(parameters){
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#constructorExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="constructorExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+class Student{
+
+constructor(name){
+
+this.name=name;
+
+}
+
+}
+
+let s1=new Student("Anjali");
+
+document.write(s1.name);
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>4. Encapsulation</h3>
+
+                    <h4>
+                        Encapsulation ka matlab data aur methods ko ek hi class ke andar rakhna hota hai. Isse data
+                        secure aur organized rehta hai.
+                    </h4>
+
+                    <h4>
+                        <b>Encapsulation means wrapping data and methods together inside a single class.</b>
+                    </h4>
+
+                    <pre>
+class ClassName{
+
+constructor(){
+
+}
+
+method(){
+
+}
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#encapsulationExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="encapsulationExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+class Student{
+
+constructor(name){
+
+this.name=name;
+
+}
+
+show(){
+
+document.write(this.name);
+
+}
+
+}
+
+let s1=new Student("Anjali");
+
+s1.show();
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>5. Inheritance</h3>
+
+                    <h4>
+                        Inheritance ki help se ek class dusri class ki properties aur methods ko use kar sakti hai.
+                    </h4>
+
+                    <h4>
+                        <b>Inheritance allows one class to use the properties and methods of another class.</b>
+                    </h4>
+
+                    <pre>
+class Child extends Parent{
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#inheritanceExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="inheritanceExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+class Animal{
+
+sound(){
+
+document.write("Animal Sound");
+
+}
+
+}
+
+class Dog extends Animal{
+
+}
+
+let d=new Dog();
+
+d.sound();
+
+<b>Output:</b>
+
+Animal Sound
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>6. Polymorphism</h3>
+
+                    <h4>
+                        Polymorphism ka matlab ek hi method ka different classes me alag-alag behavior hona hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>Polymorphism allows the same method to behave differently in different classes.</b>
+                    </h4>
+
+                    <pre>
+class Child extends Parent{
+
+method(){
+
+}
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#polymorphismExample">
+                        <span class="glyphicon glyphicon-eye-open"></span> View Examples
+                    </a>
+
+                    <div id="polymorphismExample" class="collapse">
+
+                        <pre>
+<b>Example</b>
+
+class Animal{
+
+sound(){
+
+document.write("Animal Sound");
+
+}
+
+}
+
+class Dog extends Animal{
+
+sound(){
+
+document.write("Bark");
+
+}
+
+}
+
+let d=new Dog();
+
+d.sound();
+
+<b>Output:</b>
+
+Bark
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Summary Table</h3>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+                            <th>Concept</th>
+                            <th>Purpose</th>
+                        </tr>
+
+                        <tr>
+                            <td>Class</td>
+                            <td>Blueprint for creating objects</td>
+                        </tr>
+
+                        <tr>
+                            <td>Object</td>
+                            <td>Instance of a class</td>
+                        </tr>
+
+                        <tr>
+                            <td>Constructor</td>
+                            <td>Initializes object values</td>
+                        </tr>
+
+                        <tr>
+                            <td>Encapsulation</td>
+                            <td>Wraps data and methods together</td>
+                        </tr>
+
+                        <tr>
+                            <td>Inheritance</td>
+                            <td>Reuses properties and methods of another class</td>
+                        </tr>
+
+                        <tr>
+                            <td>Polymorphism</td>
+                            <td>Allows the same method to have different behavior</td>
+                        </tr>
+
+                    </table>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>Key Points</h3>
+
+                    <ul>
+
+                        <li>OOP stands for <b>Object-Oriented Programming</b>.</li>
+
+                        <li>A <b>Class</b> is a blueprint used to create objects.</li>
+
+                        <li>An <b>Object</b> is an instance of a class.</li>
+
+                        <li>A <b>Constructor</b> initializes object properties automatically.</li>
+
+                        <li><b>Encapsulation</b> keeps data and methods together.</li>
+
+                        <li><b>Inheritance</b> allows one class to inherit another class's properties and methods.</li>
+
+                        <li><b>Polymorphism</b> allows the same method to perform different tasks.</li>
+
+                        <li>OOP makes code reusable, organized, and easier to maintain.</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>Practice Questions</h3>
+
+                    <ol>
+
+                        <li>What is Object-Oriented Programming (OOP)?</li>
+
+                        <li>What is the difference between a Class and an Object?</li>
+
+                        <li>What is a Constructor?</li>
+
+                        <li>What is Encapsulation?</li>
+
+                        <li>What is Inheritance?</li>
+
+                        <li>What is Polymorphism?</li>
+
+                        <li>Why is OOP used in JavaScript?</li>
+
+                        <li>Write a program to create a Class and an Object.</li>
+
+                        <li>Write a program demonstrating Inheritance.</li>
+
+                        <li>Write a program demonstrating Polymorphism.</li>
+
+                    </ol>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+<a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

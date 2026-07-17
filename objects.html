@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            color: #555;
+            line-height: 1.9
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        li {
+            line-height: 2
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>OBJECTS IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Object JavaScript ka ek non-primitive data type hai jiska use related information ko ek hi
+                        variable me store karne ke liye kiya jata hai. Object data ko <b>key-value pairs</b> ke form me
+                        store karta hai. Iski help se student, employee, car ya product jaise real-world data ko easily
+                        manage kiya ja sakta hai.
+                    </h4>
+
+                    <h4>
+                        <b>An object is a non-primitive data type used to store related information as key-value pairs.
+                            It helps organize multiple values in a single variable.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="objects.png">
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>What is an Object?</h3>
+
+                    <h4>
+                        Object related information ka collection hota hai jo <b>key-value pairs</b> ke form me store
+                        hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>An object is a collection of properties stored as key-value pairs.</b>
+                    </h4>
+
+                </div>
+
+                <div class="col-lg-12">
+
+                    <h3>Why do We Use Objects?</h3>
+
+                    <h4>
+                        Objects ka use multiple related values ko ek hi variable me store aur manage karne ke liye kiya
+                        jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>Objects are used to store and manage related data in a single variable.</b>
+                    </h4>
+
+                    <ul>
+
+                        <li>Store Student Details</li>
+
+                        <li>Store Employee Details</li>
+
+                        <li>Store Product Details</li>
+
+                        <li>Store Car Information</li>
+
+                        <li>Store User Profile</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Advantages of Objects</h3>
+
+                    <h4>
+                        Objects data ko organize karte hain aur code ko easy banate hain.
+                    </h4>
+
+                    <h4>
+                        <b>Objects make data organized, reusable, and easy to manage.</b>
+                    </h4>
+
+                    <ul>
+
+                        <li>Store Multiple Values</li>
+
+                        <li>Easy to Read</li>
+
+                        <li>Easy to Update</li>
+
+                        <li>Easy to Access</li>
+
+                        <li>Reusable</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>1. Creating an Object</h3>
+
+                    <h4>
+                        Object ko <b>curly braces { }</b> ki help se create kiya jata hai. Object ke andar data
+                        <b>key-value pairs</b> ke form me store hota hai.
+                    </h4>
+
+                    <h4>
+                        <b>An object is created using curly braces {}. It stores data as key-value pairs.</b>
+                    </h4>
+
+                    <pre>
+let objectName = {
+
+key : value
+
+};
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#createObject">
+                        View Examples
+                    </a>
+
+                    <div id="createObject" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let student = {
+
+name : "Anjali",
+
+age : 21,
+
+city : "Delhi"
+
+};
+
+document.write(student.name);
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let car = {
+
+brand : "Toyota",
+
+model : "Fortuner"
+
+};
+
+document.write(car.brand);
+
+<b>Output:</b>
+
+Toyota
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>2. Access Object Properties</h3>
+
+                    <h4>
+                        Object ki properties ko access karne ke liye <b>Dot Notation (.)</b> aur <b>Bracket Notation
+                            ([])</b> ka use kiya jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>Object properties can be accessed using dot notation or bracket notation.</b>
+                    </h4>
+
+                    <pre>
+object.property
+
+object["property"]
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#accessObject">
+                        View Examples
+                    </a>
+
+                    <div id="accessObject" class="collapse">
+
+                        <pre>
+<b>Example 1 : Dot Notation</b>
+
+let student = {
+
+name : "Anjali",
+
+age : 21
+
+};
+
+document.write(student.name);
+
+<b>Output:</b>
+
+Anjali
+</pre>
+
+                        <pre>
+<b>Example 2 : Bracket Notation</b>
+
+let student = {
+
+city : "Delhi"
+
+};
+
+document.write(student["city"]);
+
+<b>Output:</b>
+
+Delhi
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>3. Add New Property</h3>
+
+                    <h4>
+                        Object me baad me bhi nayi property add ki ja sakti hai.
+                    </h4>
+
+                    <h4>
+                        <b>New properties can be added to an object at any time.</b>
+                    </h4>
+
+                    <pre>
+object.property = value;
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#addProperty">
+                        View Examples
+                    </a>
+
+                    <div id="addProperty" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let student = {
+
+name : "Anjali"
+
+};
+
+student.age = 21;
+
+document.write(student.age);
+
+<b>Output:</b>
+
+21
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let student = {
+
+name : "Anjali"
+
+};
+
+student.city = "Delhi";
+
+document.write(student.city);
+
+<b>Output:</b>
+
+Delhi
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>4. Update Property</h3>
+
+                    <h4>
+                        Object ki existing property ki value ko change ya update kiya ja sakta hai.
+                    </h4>
+
+                    <h4>
+                        <b>Existing object properties can be updated.</b>
+                    </h4>
+
+                    <pre>
+object.property = newValue;
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#updateProperty">
+                        View Examples
+                    </a>
+
+                    <div id="updateProperty" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let student = {
+
+name : "Anjali"
+
+};
+
+student.name = "Riya";
+
+document.write(student.name);
+
+<b>Output:</b>
+
+Riya
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let student = {
+
+age : 21
+
+};
+
+student.age = 22;
+
+document.write(student.age);
+
+<b>Output:</b>
+
+22
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>5. Delete Property</h3>
+
+                    <h4>
+                        <b>delete</b> keyword ka use object ki kisi property ko permanently remove karne ke liye kiya
+                        jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>The delete keyword removes a property from an object.</b>
+                    </h4>
+
+                    <pre>
+delete object.property;
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#deleteProperty">
+                        View Examples
+                    </a>
+
+                    <div id="deleteProperty" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let student = {
+
+name : "Anjali",
+
+age : 21
+
+};
+
+delete student.age;
+
+document.write(student.age);
+
+<b>Output:</b>
+
+undefined
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let student = {
+
+name : "Anjali",
+
+city : "Delhi"
+
+};
+
+delete student.city;
+
+document.write(student.city);
+
+<b>Output:</b>
+
+undefined
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>6. Object Methods</h3>
+
+                    <h4>
+                        Object ke andar function bhi store kiya ja sakta hai. Object ke andar jo function hota hai use
+                        <b>Method</b> kaha jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>An object method is a function stored inside an object.</b>
+                    </h4>
+
+                    <pre>
+let object={
+
+methodName:function(){
+
+}
+
+};
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#objectMethod">
+                        View Examples
+                    </a>
+
+                    <div id="objectMethod" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let student={
+
+name:"Anjali",
+
+greet:function(){
+
+document.write("Hello");
+
+}
+
+};
+
+student.greet();
+
+<b>Output:</b>
+
+Hello
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let calculator={
+
+add:function(){
+
+document.write(10+20);
+
+}
+
+};
+
+calculator.add();
+
+<b>Output:</b>
+
+30
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Summary Table</h3>
+
+                    <table class="table table-bordered">
+
+                        <tr>
+                            <th>Concept</th>
+                            <th>Purpose</th>
+                        </tr>
+
+                        <tr>
+                            <td>Create Object</td>
+                            <td>Create a new object</td>
+                        </tr>
+
+                        <tr>
+                            <td>Access Property</td>
+                            <td>Read object property</td>
+                        </tr>
+
+                        <tr>
+                            <td>Add Property</td>
+                            <td>Add a new property</td>
+                        </tr>
+
+                        <tr>
+                            <td>Update Property</td>
+                            <td>Modify existing property</td>
+                        </tr>
+
+                        <tr>
+                            <td>Delete Property</td>
+                            <td>Remove a property</td>
+                        </tr>
+
+                        <tr>
+                            <td>Object Method</td>
+                            <td>Function inside an object</td>
+                        </tr>
+
+                        <tr>
+                            <td>for...in Loop</td>
+                            <td>Access all object properties</td>
+                        </tr>
+
+                    </table>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>7. for...in Loop</h3>
+
+                    <h4>
+                        <b>for...in</b> Loop ka use object ki sabhi properties ko ek-ek karke access karne ke liye kiya
+                        jata hai.
+                    </h4>
+
+                    <h4>
+                        <b>The for...in loop is used to iterate through all properties of an object.</b>
+                    </h4>
+
+                    <pre>
+for(let key in object){
+
+}
+</pre>
+
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#forinExample">
+                        View Examples
+                    </a>
+
+                    <div id="forinExample" class="collapse">
+
+                        <pre>
+<b>Example 1</b>
+
+let student={
+
+name:"Anjali",
+
+age:21
+
+};
+
+for(let key in student){
+
+document.write(key+" : "+student[key]+"<br>");
+
+}
+
+<b>Output:</b>
+
+name : Anjali
+
+age : 21
+</pre>
+
+                        <pre>
+<b>Example 2</b>
+
+let car={
+
+brand:"Toyota",
+
+model:"Fortuner"
+
+};
+
+for(let key in car){
+
+document.write(key+" : "+car[key]+"<br>");
+
+}
+
+<b>Output:</b>
+
+brand : Toyota
+
+model : Fortuner
+</pre>
+
+                    </div>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Key Points</h3>
+
+                    <ul>
+
+                        <li>Objects store data as key-value pairs.</li>
+
+                        <li>Objects are created using curly braces <b>{ }</b>.</li>
+
+                        <li>Properties can be accessed using dot or bracket notation.</li>
+
+                        <li>New properties can be added at any time.</li>
+
+                        <li>Existing properties can be updated.</li>
+
+                        <li>The <b>delete</b> keyword removes a property.</li>
+
+                        <li>Objects can contain methods.</li>
+
+                        <li><b>for...in</b> loop is used to access all object properties.</li>
+
+                    </ul>
+
+                </div>
+                <div class="col-lg-12">
+
+                    <h3>Practice Questions</h3>
+
+                    <ol>
+
+                        <li>What is an Object?</li>
+
+                        <li>Why do we use Objects?</li>
+
+                        <li>How do you create an Object?</li>
+
+                        <li>How do you access object properties?</li>
+
+                        <li>What is the difference between Dot Notation and Bracket Notation?</li>
+
+                        <li>How do you add a new property to an object?</li>
+
+                        <li>How do you update an existing property?</li>
+
+                        <li>What is the use of the <b>delete</b> keyword?</li>
+
+                        <li>What is an Object Method?</li>
+
+                        <li>Write a program using <b>for...in</b> loop.</li>
+
+                    </ol>
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+<!-- jQuery library -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- Latest compiled JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

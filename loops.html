@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb
+        }
+
+        .col-lg-8 {
+            padding-top: 25px;
+        }
+
+        .section1 {
+            padding: 60px 0
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08)
+        }
+
+        h1 {
+            text-align: center;
+            color: #f7690a;
+            font-weight: 700
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            line-height: 1.9;
+            color: #555
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        li {
+            line-height: 2
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+        .home-btn{
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    background: #f7690a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    z-index: 9999;
+    transition: all .3s ease;
+}
+
+.home-btn:hover{
+    background: #e65c00;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,.35);
+}
+
+.home-btn:focus{
+    color:#fff;
+    text-decoration:none;
+}
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>LOOPS IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Loops ka use kisi code ko baar-baar execute karne ke liye kiya jata hai. Agar hume ek hi task ko
+                        multiple times perform karna ho, to baar-baar same code likhne ki jagah loop ka use karte hain.
+                        Loops code ko chhota, simple aur reusable banate hain. JavaScript me alag-alag situations ke
+                        liye different types ke loops available hote hain.
+                    </h4>
+                    <h4>
+                        <b>Loops are used to execute a block of code repeatedly until a specified condition becomes
+                            false. They make the code shorter, cleaner, and more efficient.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="loops.png">
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>What is a Loop?</h3>
+                    <h4>
+                        Loop ek programming statement hai jo kisi block of code ko tab tak baar-baar execute karta hai
+                        jab tak di gayi condition true rehti hai.
+                    </h4>
+                    <h4>
+                        <b>A loop is a programming statement that repeatedly executes a block of code as long as the
+                            specified condition is true.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Types of Loops</h3>
+                    <h4>
+                        JavaScript me different situations ke liye kai types ke loops use kiye jate hain.
+                    </h4>
+                    <h4>
+                        <b>JavaScript provides different types of loops for executing code repeatedly.</b>
+                    </h4>
+                    <ul>
+                        <li>for Loop</li>
+                        <li>while Loop</li>
+                        <li>do...while Loop</li>
+                        <li>for...in Loop</li>
+                        <li>for...of Loop</li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>1. for Loop</h3>
+                    <h4>
+                        <b>for</b> Loop ka use tab kiya jata hai jab hume pehle se pata ho ki code kitni baar execute
+                        karna hai. Ye JavaScript ka sabse commonly used loop hai.
+                    </h4>
+                    <h4>
+                        <b>The for loop is used when the number of iterations is known in advance. It is the most
+                            commonly used loop in JavaScript.</b>
+                    </h4>
+                    <pre>
+for(initialization; condition; increment/decrement){
+    // Code to execute
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#forLoopExample">
+                        View Examples
+                    </a>
+                    <div id="forLoopExample" class="collapse">
+                        <pre>
+<b>Example 1: Print Numbers from 1 to 5</b>
+
+for(let i = 1; i <= 5; i++){
+    document.write(i + "<br>");
+}
+
+<b>Output:</b>
+1
+2
+3
+4
+5
+</pre>
+                        <pre>
+<b>Example 2: Print Even Numbers</b>
+
+for(let i = 2; i <= 10; i += 2){
+    document.write(i + "<br>");
+}
+
+<b>Output:</b>
+2
+4
+6
+8
+10
+</pre>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>2. while Loop</h3>
+                    <h4>
+                        <b>while</b> Loop ka use tab kiya jata hai jab hume pehle se ye pata na ho ki loop kitni baar
+                        chalega. Jab tak condition true rehti hai, tab tak loop execute hota rehta hai.
+                    </h4>
+                    <h4>
+                        <b>The while loop executes a block of code repeatedly as long as the specified condition is
+                            true.</b>
+                    </h4>
+                    <pre>
+while(condition){
+    // Code to execute
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#whileLoopExample">
+                        View Examples
+                    </a>
+                    <div id="whileLoopExample" class="collapse">
+                        <pre>
+<b>Example 1: Print Numbers from 1 to 5</b>
+
+let i = 1;
+
+while(i <= 5){
+    document.write(i + "<br>");
+    i++;
+}
+
+<b>Output:</b>
+1
+2
+3
+4
+5
+</pre>
+                        <pre>
+<b>Example 2: Print Multiples of 5</b>
+
+let i = 5;
+
+while(i <= 25){
+    document.write(i + "<br>");
+    i += 5;
+}
+
+<b>Output:</b>
+5
+10
+15
+20
+25
+</pre>
+                    </div>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>3. do...while Loop</h3>
+                    <h4>
+                        <b>do...while</b> Loop ka use tab kiya jata hai jab hume code ko kam se kam ek baar execute
+                        karna ho. Is loop me pehle code execute hota hai aur uske baad condition check ki jati hai.
+                    </h4>
+                    <h4>
+                        <b>The do...while loop executes the block of code at least once before checking the
+                            condition.</b>
+                    </h4>
+                    <pre>
+do{
+    // Code to execute
+}
+while(condition);
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#doWhileExample">
+                        View Examples
+                    </a>
+                    <div id="doWhileExample" class="collapse">
+                        <pre>
+<b>Example 1: Print Numbers from 1 to 5</b>
+
+let i = 1;
+
+do{
+    document.write(i + "<br>");
+    i++;
+}
+while(i <= 5);
+
+<b>Output:</b>
+1
+2
+3
+4
+5
+</pre>
+                        <pre>
+<b>Example 2: Loop Executes at Least Once</b>
+
+let i = 10;
+
+do{
+    document.write(i);
+}
+while(i < 5);
+
+<b>Output:</b>
+10
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>4. Nested Loop</h3>
+                    <h4>
+                        <b>Nested Loop</b> ka matlab hota hai ek loop ke andar doosra loop use karna. Outer loop jitni
+                        baar chalta hai, inner loop bhi har iteration ke liye execute hota hai. Nested Loops ka use
+                        pattern printing, tables aur matrices ke liye kiya jata hai.
+                    </h4>
+                    <h4>
+                        <b>A nested loop is a loop inside another loop. The inner loop executes completely for each
+                            iteration of the outer loop.</b>
+                    </h4>
+                    <pre>
+for(initialization; condition; increment){
+    for(initialization; condition; increment){
+        // Code to execute
+    }
+}
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#nestedLoopExample">
+                        View Examples
+                    </a>
+                    <div id="nestedLoopExample" class="collapse">
+                        <pre>
+<b>Example 1: Print a Square Pattern</b>
+
+for(let i = 1; i <= 3; i++){
+
+    for(let j = 1; j <= 3; j++){
+        document.write("* ");
+    }
+
+    document.write("&lt;br&gt;");
+}
+
+<b>Output:</b>
+
+* * *
+* * *
+* * *
+</pre>
+                        <pre>
+<b>Example 2: Multiplication Table (1 to 3)</b>
+
+for(let i = 1; i <= 3; i++){
+
+    for(let j = 1; j <= 3; j++){
+        document.write(i * j + " ");
+    }
+
+    document.write("&lt;br&gt;");
+}
+
+<b>Output:</b>
+
+1 2 3
+2 4 6
+3 6 9
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>5. break Statement</h3>
+                    <h4>
+                        <b>break</b> Statement ka use loop ko turant stop karne ke liye kiya jata hai. Jab <b>break</b>
+                        execute hota hai, to loop wahi par terminate ho jata hai aur control loop ke bahar aa jata hai.
+                    </h4>
+                    <h4>
+                        <b>The break statement is used to terminate a loop immediately when a specified condition is
+                            met.</b>
+                    </h4>
+                    <pre>
+break;
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#breakExample">
+                        View Examples
+                    </a>
+
+                    <div id="breakExample" class="collapse">
+                        <pre>
+<b>Example 1: Stop the Loop at 5</b>
+
+for(let i = 1; i <= 10; i++){
+
+    if(i == 5){
+        break;
+    }
+
+    document.write(i + "&lt;br&gt;");
+}
+
+<b>Output:</b>
+
+1
+2
+3
+4
+</pre>
+                        <pre>
+<b>Example 2: Stop When Number is Found</b>
+
+for(let i = 1; i <= 10; i++){
+
+    if(i == 8){
+        document.write("Number Found");
+        break;
+    }
+
+    document.write(i + "&lt;br&gt;");
+}
+
+<b>Output:</b>
+
+1
+2
+3
+4
+5
+6
+7
+Number Found
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>6. continue Statement</h3>
+                    <h4>
+                        <b>continue</b> Statement ka use loop ki current iteration ko skip karne ke liye kiya jata hai.
+                        Jab <b>continue</b> execute hota hai, to us iteration ka remaining code skip ho jata hai aur
+                        loop next iteration par chala jata hai.
+                    </h4>
+                    <h4>
+                        <b>The continue statement skips the current iteration of a loop and moves to the next
+                            iteration.</b>
+                    </h4>
+                    <pre>
+continue;
+</pre>
+                    <a class="example-btn btn btn-warning" data-toggle="collapse" href="#continueExample">
+                        View Examples
+                    </a>
+                    <div id="continueExample" class="collapse">
+                        <pre>
+<b>Example 1: Skip Number 5</b>
+
+for(let i = 1; i <= 10; i++){
+
+    if(i == 5){
+        continue;
+    }
+
+    document.write(i + "&lt;br&gt;");
+}
+
+<b>Output:</b>
+
+1
+2
+3
+4
+6
+7
+8
+9
+10
+</pre>
+                        <pre>
+<b>Example 2: Print Only Odd Numbers</b>
+
+for(let i = 1; i <= 10; i++){
+
+    if(i % 2 == 0){
+        continue;
+    }
+
+    document.write(i + "&lt;br&gt;");
+}
+
+<b>Output:</b>
+
+1
+3
+5
+7
+9
+</pre>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <h3>Summary Table</h3>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Loop</th>
+                            <th>Use</th>
+                        </tr>
+                        <tr>
+                            <td>for</td>
+                            <td>Known number of iterations</td>
+                        </tr>
+                        <tr>
+                            <td>while</td>
+                            <td>Condition-based loop</td>
+                        </tr>
+                        <tr>
+                            <td>do...while</td>
+                            <td>Runs at least once</td>
+                        </tr>
+                        <tr>
+                            <td>Nested Loop</td>
+                            <td>Loop inside another loop</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Key Points</h3>
+                    <ul>
+                        <li>Loops repeat code.</li>
+                        <li>for loop is most commonly used.</li>
+                        <li>while checks the condition first.</li>
+                        <li>do...while runs at least one time.</li>
+                        <li>break stops the loop and continue skips one iteration.</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Practice Questions</h3>
+                    <ol>
+                        <li>What is a loop?</li>
+                        <li>Write the syntax of a for loop.</li>
+                        <li>Difference between while and do...while?</li>
+                        <li>What is a nested loop?</li>
+                        <li>Difference between break and continue?</li>
+                    </ol>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+<a href="index.html#topics" class="home-btn">
+    <span class="glyphicon glyphicon-home"></span>
+</a>
+
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>

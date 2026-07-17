@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Types in JavaScript</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: Poppins, sans-serif;
+            background: #f5f7fb;
+        }
+
+        .col-lg-8 {
+            padding-top: 30px;
+        }
+
+        .section1 {
+            padding: 60px 0;
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+        }
+
+        h1 {
+            color: #f7690a;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 30px
+        }
+
+        h3 {
+            color: #1f3b73;
+            border-left: 5px solid #f7690a;
+            padding-left: 12px;
+            margin-top: 35px
+        }
+
+        h4 {
+            line-height: 1.9;
+            color: #555
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px
+        }
+
+        pre {
+            background: #1f2937;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            border: none
+        }
+
+        .table th {
+            background: #f7690a;
+            color: #fff;
+            text-align: center
+        }
+
+        .table td {
+            text-align: center
+        }
+
+        li {
+            line-height: 2
+        }
+
+        .home-btn {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 55px;
+            height: 55px;
+            background: #f7690a;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 24px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+            z-index: 9999;
+            transition: all .3s ease;
+        }
+
+        .home-btn:hover {
+            background: #e65c00;
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-5px) scale(1.08);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, .35);
+        }
+
+        .home-btn:focus {
+            color: #fff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="section1">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <h1>DATA TYPES IN JAVASCRIPT</h1>
+                </div>
+
+                <div class="col-lg-8">
+                    <h4>
+                        Data Type batata hai ki kisi variable me kis tarah ka data store kiya gaya hai. JavaScript me
+                        alag-alag data types hote hain jo text, numbers, true/false values ya multiple values ko store
+                        karte hain. Sahi data type use karne se program sahi tarike se kaam karta hai aur code ko
+                        samajhna bhi aasaan ho jata hai.
+                    </h4>
+                    <h4>
+                        <b> A data type defines the kind of value stored in a variable. JavaScript supports different
+                            data
+                            types such as text, numbers, boolean values, and objects.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-4">
+                    <img src="datatype.png">
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>What is a Data Type?</h3>
+                    <h4>
+                        Data Type batata hai ki variable me kis type ki value store hai, jaise text, number ya
+                        true/false.
+                    </h4>
+                    <h4>
+                        <b> A data type defines the type of value stored in a variable.</b>
+                    </h4>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Types of Data Types</h3>
+                    <h4>
+                        JavaScript me kai tarah ke data types hote hain. Har data type ka apna alag purpose hota hai.
+                    </h4>
+                    <h4>
+                        <b>JavaScript provides different data types to store different kinds of values.</b>
+                    </h4>
+                    <ul>
+                        <li>String</li>
+                        <li>Number</li>
+                        <li>Boolean</li>
+                        <li>Undefined</li>
+                        <li>Null</li>
+                        <li>Object</li>
+                        <li>Array</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>1. String</h3>
+                    <h4>
+                        String ka use text ya characters store karne ke liye kiya jata hai. Isse single quotes (' ') ya
+                        double quotes (" ") ke andar likha jata hai.
+                    </h4>
+                    <h4>
+                        <b> A string is used to store text. It is written inside single or double quotes.</b>
+                    </h4>
+                    <pre>
+let name = "Anjali";
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>2. Number</h3>
+                    <h4>
+                        Number data type ka use integer aur decimal values store karne ke liye hota hai.
+                    </h4>
+                    <h4>
+                        <b>A number data type stores numeric values such as integers and decimals.</b>
+                    </h4>
+                    <pre>
+let age = 21;
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>3. Boolean</h3>
+                    <h4>
+                        Boolean data type me sirf do values hoti hain: true aur false. Iska use decision making me hota
+                        hai.
+                    </h4>
+                    <h4>
+                        <b>A boolean data type has only two values: true and false.</b>
+                    </h4>
+                    <pre>
+let isStudent = true;
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>4. Undefined</h3>
+                    <h4>
+                        Jab kisi variable ko declare kiya jata hai lekin usme koi value assign nahi hoti, tab uski value
+                        undefined hoti hai.
+                    </h4>
+                    <h4>
+                        <b> A variable that has no assigned value is called undefined.</b>
+                    </h4>
+                    <pre>
+let x;
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>5. Null</h3>
+                    <h4>
+                        Null ka matlab hota hai ki variable me jaanbujhkar koi value nahi rakhi gayi hai.
+                    </h4>
+                    <h4>
+                        <b> Null represents an intentionally empty value.</b>
+                    </h4>
+                    <pre>
+let data = null;
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>6. Object</h3>
+                    <h4>
+                        Object multiple related values ko key-value pairs ke form me store karta hai.
+                    </h4>
+                    <h4>
+                        <b> An object stores data in key-value pairs.</b>
+                    </h4>
+                    <pre>
+let student = {
+    name: "Anjali",
+    age: 21
+};
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>7. Array</h3>
+                    <h4>
+                        Array ek hi variable me multiple values store karta hai.
+                    </h4>
+                    <h4>
+                        <b>An array stores multiple values in a single variable.</b>
+                    </h4>
+                    <pre>
+let colors = ["Red", "Blue", "Green"];
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Using typeof</h3>
+                    <h4>
+                        <b>typeof</b> operator kisi bhi value ka data type batata hai.
+                    </h4>
+                    <h4>
+                        <b> The typeof operator is used to check the data type of a value.</b>
+                    </h4>
+                    <pre>
+typeof "Hello"   // string
+typeof 25        // number
+typeof true      // boolean
+</pre>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Summary Table</h3>
+                    <h4>
+                        Neeche table me sabhi important data types aur unke examples diye gaye hain.
+                    </h4>
+                    <h4>
+                        <b>The following table shows the common JavaScript data types with examples.</b>
+                    </h4>
+                    <table class="table table-bordered">
+                        <tr>
+                            <th>Data Type</th>
+                            <th>Example</th>
+                        </tr>
+                        <tr>
+                            <td>String</td>
+                            <td>"Hello"</td>
+                        </tr>
+                        <tr>
+                            <td>Number</td>
+                            <td>100</td>
+                        </tr>
+                        <tr>
+                            <td>Boolean</td>
+                            <td>true</td>
+                        </tr>
+                        <tr>
+                            <td>Undefined</td>
+                            <td>let x;</td>
+                        </tr>
+                        <tr>
+                            <td>Null</td>
+                            <td>null</td>
+                        </tr>
+                        <tr>
+                            <td>Object</td>
+                            <td>{ }</td>
+                        </tr>
+                        <tr>
+                            <td>Array</td>
+                            <td>[ ]</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Key Points</h3>
+                    <h4>
+                        Revision ke liye in important points ko yaad rakhiye.
+                    </h4>
+                    <h4>
+                        <b>Remember these important points.</b>
+                    </h4>
+                    <ul>
+                        <li>Every value has a data type.</li>
+                        <li>String stores text.</li>
+                        <li>Number stores numeric values.</li>
+                        <li>Boolean stores true or false.</li>
+                        <li>Undefined means no value is assigned.</li>
+                        <li>Null represents an empty value.</li>
+                        <li>Object and Array store collections of data.</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-12">
+                    <h3>Practice Questions</h3>
+                    <ol>
+                        <li>What is a data type?</li>
+                        <li>Name any five data types.</li>
+                        <li>What is the difference between null and undefined?</li>
+                        <li>What does typeof do?</li>
+                        <li>Write one example of a string and a number.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="index.html#topics" class="home-btn">
+        <span class="glyphicon glyphicon-home"></span>
+    </a>
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>
